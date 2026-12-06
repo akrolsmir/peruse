@@ -9,8 +9,8 @@ import type { Id } from "@/convex/_generated/dataModel";
 
 const models: { value: ASRModel; label: string; description: string }[] = [
   {
-    value: "mai-transcribe-2",
-    label: "MAI-Transcribe-2",
+    value: "mai-transcribe-2.5",
+    label: "MAI-Transcribe-2.5",
     description:
       "Lowest error rate, fast, speaker diarization. Audio over ~37MB fails (OpenRouter limit)",
   },
@@ -19,7 +19,7 @@ const models: { value: ASRModel; label: string; description: string }[] = [
     label: "WhisperX Large v3",
     description: "Word-level timestamps with speaker diarization",
   },
-  // Whisper and Canary-Qwen are still valid ASRModel values (and still work for
+  // MAI-Transcribe-2, Whisper and Canary-Qwen are still valid ASRModel values (and still work for
   // retries of old episodes); they're just hidden from the picker.
   // {
   //   value: "whisper",
@@ -46,7 +46,7 @@ export function UploadForm() {
   const [file, setFile] = useState<File | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [title, setTitle] = useState(searchParams.get("title") || "");
-  const [model, setModel] = useState<ASRModel>("mai-transcribe-2");
+  const [model, setModel] = useState<ASRModel>("mai-transcribe-2.5");
   const [minSpeakers, setMinSpeakers] = useState(2);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");

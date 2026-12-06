@@ -7,7 +7,12 @@ export interface TranscriptSegment {
   speaker?: string;
 }
 
-export type ASRModel = "whisper" | "canary-qwen" | "whisperx" | "mai-transcribe-2";
+export type ASRModel =
+  | "whisper"
+  | "canary-qwen"
+  | "whisperx"
+  | "mai-transcribe-2"
+  | "mai-transcribe-2.5";
 
 export interface ASROptions {
   minSpeakers?: number;
@@ -172,10 +177,16 @@ class WhisperXASR implements ASRProvider {
   }
 }
 
-// --- MAI-Transcribe-2 (Microsoft AI, served via OpenRouter) ---
+// --- MAI-Transcribe 2 / 2.5 (Microsoft AI, served via OpenRouter) ---
+// 2.5 (Dec 2026) is a drop-in successor: same API and price, lower WER and much
+// better diarization. 2 stays selectable so retries of old episodes reproduce.
 
 const OPENROUTER_TRANSCRIPTIONS_URL = "https://openrouter.ai/api/v1/audio/transcriptions";
-const MAI_MODEL = "microsoft/mai-transcribe-2";
+const MAI_MODELS = {
+  "mai-transcribe-2": { slug: "microsoft/mai-transcribe-2", label: "MAI-Transcribe-2" },
+  "mai-transcribe-2.5": { slug: "microsoft/mai-transcribe-2.5", label: "MAI-Transcribe-2.5" },
+} as const;
+type MAIModel = keyof typeof MAI_MODELS;
 
 interface OpenRouterSegment {
   start: number;
@@ -193,7 +204,7 @@ interface OpenRouterTranscription {
   usage?: { seconds?: number; cost?: number };
 }
 
-// OpenRouter rejects request bodies over 50MB, and MAI-Transcribe-2 doesn't accept
+// OpenRouter rejects request bodies over 50MB, and MAI-Transcribe doesn't accept
 // URL input through OpenRouter, so the audio has to be inlined as base64 (4/3 overhead).
 const OPENROUTER_MAX_BODY_BYTES = 50 * 1024 * 1024;
 const MAX_INLINE_AUDIO_BYTES = Math.floor((OPENROUTER_MAX_BODY_BYTES * 3) / 4) - 64 * 1024;
@@ -212,6 +223,8 @@ function formatFromContentType(contentType: string | null, audioUrl: string): st
 }
 
 class MAITranscribeASR implements ASRProvider {
+  constructor(private model: MAIModel) {}
+
   async transcribe(audioUrl: string): Promise<TranscriptSegment[]> {
     const apiKey = process.env.OPENROUTER_API_KEY;
     if (!apiKey) throw new Error("OPENROUTER_API_KEY is not set");
@@ -223,7 +236,7 @@ class MAITranscribeASR implements ASRProvider {
       const mb = (audio.length / 1e6).toFixed(1);
       const maxMb = (MAX_INLINE_AUDIO_BYTES / 1e6).toFixed(0);
       throw new Error(
-        `Audio is ${mb}MB; MAI-Transcribe-2 via OpenRouter accepts at most ~${maxMb}MB inline. Re-encode at a lower bitrate or pick another model.`,
+        `Audio is ${mb}MB; ${MAI_MODELS[this.model].label} via OpenRouter accepts at most ~${maxMb}MB inline. Re-encode at a lower bitrate or pick another model.`,
       );
     }
     const format = formatFromContentType(audioRes.headers.get("content-type"), audioUrl);
@@ -235,7 +248,7 @@ class MAITranscribeASR implements ASRProvider {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        model: MAI_MODEL,
+        model: MAI_MODELS[this.model].slug,
         input_audio: { data: audio.toString("base64"), format },
         response_format: "verbose_json",
         timestamp_granularities: ["segment"],
@@ -292,7 +305,8 @@ export function createASR(model: ASRModel = "whisper"): ASRProvider {
     case "whisperx":
       return new WhisperXASR(client);
     case "mai-transcribe-2":
-      return new MAITranscribeASR();
+    case "mai-transcribe-2.5":
+      return new MAITranscribeASR(model);
     case "whisper":
     default:
       return new WhisperASR(client);
