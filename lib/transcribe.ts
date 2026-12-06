@@ -25,7 +25,7 @@ export interface ASRProvider {
 // --- Whisper ---
 
 const WHISPER_VERSION =
-  "vaibhavs10/incredibly-fast-whisper:3ab86df6c8f54c11309d4d1f930ac292bad43ace52d10c80d87eb258b3c9f79c";
+  "vaibhavs10/incredibly-fast-whisper:c6433aab18b7318bbae316495f1a097fc067deef7d59dc2f33e45077ae5956c7";
 
 interface WhisperChunk {
   text: string;
@@ -50,7 +50,7 @@ class WhisperASR implements ASRProvider {
         audio: audioUrl,
         task: "transcribe",
         batch_size: 24,
-        return_timestamps: true,
+        timestamp: "chunk",
       },
     })) as WhisperOutput;
 
@@ -308,7 +308,10 @@ export function createASR(model: ASRModel = "whisper"): ASRProvider {
     case "mai-transcribe-2.5":
       return new MAITranscribeASR(model);
     case "whisper":
-    default:
       return new WhisperASR(client);
+    default:
+      // Fail loudly: a silent Whisper fallback hid a stale Convex deploy that
+      // didn't know "mai-transcribe-2.5" yet.
+      throw new Error(`Unknown ASR model "${model}". Is the Convex deployment up to date?`);
   }
 }

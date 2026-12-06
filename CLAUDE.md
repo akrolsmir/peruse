@@ -36,6 +36,8 @@ No test suite is configured.
 
 **Post-processing** (in `lib/postprocess.ts`): Uses Claude Sonnet with JSON schema structured outputs. Chunks transcripts into ~60-second segments for parallel processing, then generates summary + chapters.
 
+**Deploys:** Vercel builds from `main`. When `CONVEX_DEPLOY_KEY` is set in Vercel's Production env, the build (see `vercel.json`) also pushes Convex functions via `convex deploy`. The live site uses the _dev_ Convex deployment, so that key is a dev deploy key. Without it, Convex changes only go live when someone runs `bunx convex dev` locally, which also means a local `convex dev` session hot-patches the live site.
+
 **Database:** Single `episodes` table in Convex. Transcripts, summaries, and chapters stored as JSON strings. Slug field is indexed for lookups.
 
 ## Environment Variables
