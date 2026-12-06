@@ -26,6 +26,7 @@ const MODEL_LABEL: Record<string, string> = {
   whisper: "Whisper large-v3",
   "canary-qwen": "Canary-Qwen 2.5B",
   "mai-transcribe-2": "MAI-Transcribe-2",
+  "mai-transcribe-2.5": "MAI-Transcribe-2.5",
 };
 
 const SPEAKER_COLORS = [
@@ -51,7 +52,7 @@ const SIDE_STYLE: Record<Side, { tag: string; border: string; label: string }> =
   },
 };
 
-// Verbatim models (MAI-Transcribe-2) keep every filler that Whisper drops, which
+// Verbatim models (MAI-Transcribe) keep every filler that Whisper drops, which
 // swamps a raw diff. These are stripped when "ignore fillers" is on.
 const FILLERS = new Set(["um", "uh", "umm", "uhh", "mm", "hmm", "mhm", "like"]);
 
