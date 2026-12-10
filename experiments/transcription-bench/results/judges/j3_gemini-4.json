@@ -1,0 +1,794 @@
+[
+ {
+  "window": 4,
+  "setup": "luna-fast",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Hallucinates institutional and personal names ('CG' becomes 'LTFF', 'Scott Gunther/Garrabrant' becomes 'Scott Alexander') and mishears 'buys proportional' as 'biased in proportion' and 'not a lot of time' as 'all that'."
+ },
+ {
+  "window": 4,
+  "setup": "prod",
+  "readability": 7,
+  "faithfulness": 6,
+  "accuracy": 2,
+  "overall": 3,
+  "note": "Severely mangles speaker attribution throughout (giving David's lines to Katja, Katja's to Austin, and Austin's to Katja) and introduces bizarre errors like 'civils' for 'swivels'."
+ },
+ {
+  "window": 4,
+  "setup": "opus55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Incorrectly replaces 'Scott Gunther' with 'Scott Alexander' and leaves clunky raw transcript artifacts like 'thing that I got to run. Great conversation on is' and 'all that...'."
+ },
+ {
+  "window": 4,
+  "setup": "ds2",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Leaves a raw 'Speaker 05' label in the text, hallucinates 'CEA' for 'CG', and retains choppy, unedited phrasing ('because I feel like that's how', 'not be all that')."
+ },
+ {
+  "window": 4,
+  "setup": "lunapro2",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Distorts the meaning of the Anthropic matching mechanism ('people who give funding to Anthropic gets matched'), attributes Austin's goodbye to David ('thanks, David' spoken by David), and invents 'Scott Alexander'."
+ },
+ {
+  "window": 4,
+  "setup": "sonnet2",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Leaves an unedited 'Speaker 5' label near the end and hallucinates the name 'Scott Agani'."
+ },
+ {
+  "window": 4,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "Replaces 'Scott Gunther' with 'Scott Alexander' and changes 'not a lot of time' to 'not be all that', though speaker attribution and sentence cleanup are otherwise strong."
+ },
+ {
+  "window": 4,
+  "setup": "luna2",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Reverses the meaning of the Anthropic match ('any group that gives Anthropic billions of dollars gets matched') and leaves a raw 'SPEAKER_05' label."
+ },
+ {
+  "window": 4,
+  "setup": "luna2-low",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Distorts the Anthropic funding point into 'people who give funding to Anthropic will just get matched', invents 'Scott Alexander', and leaves a raw 'SPEAKER_05' label."
+ },
+ {
+  "window": 4,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Hallucinates 'Scott Alexander', misinterprets 'I got to run' as 'I've got to run by people', and keeps awkward trailing phrases like 'because that's how' and 'not be all that'."
+ },
+ {
+  "window": 4,
+  "setup": "haiku2",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Leaves a raw 'SPEAKER_05' tag, invents the name 'Scott Agani', and retains garbled phrasing like 'not be all that' and 'got to run a great conversation on'."
+ },
+ {
+  "window": 2,
+  "setup": "luna-fast",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "Good cleanup and correctly identifies CAIS, though it introduces an awkward repetition ('Scott Alexander recently released Scott Alexander's') and leaves the 'backhander papers' ASR error uncorrected."
+ },
+ {
+  "window": 2,
+  "setup": "luna2-low",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Drops an entire important sentence from David ('So I think it's really important to educate people that that is achievable and direct them towards that') and fails to fix ASR errors like 'case statement' and 'backhander papers'."
+ },
+ {
+  "window": 2,
+  "setup": "lunapro2",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Leaves uncorrected ASR errors ('case letter', 'backhander papers', 'P-risk') and retains a dangling false start ('as opposed to—') across paragraph breaks."
+ },
+ {
+  "window": 2,
+  "setup": "prod",
+  "readability": 7,
+  "faithfulness": 4,
+  "accuracy": 4,
+  "overall": 4,
+  "note": "Over-condenses into summary and misattributes Austin's statement about the '20% absolute reduction in P(doom)' to David."
+ },
+ {
+  "window": 2,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Breaks David's speech mid-sentence across paragraphs (where Katja backchanneled in the raw audio) and leaves 'backhander papers' uncorrected."
+ },
+ {
+  "window": 2,
+  "setup": "haiku2",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Splits a sentence mid-clause across paragraphs with awkward comma-spliced clutter ('as opposed to, I'm really worried...') and leaves ASR errors like 'case statement' and 'backhander papers'."
+ },
+ {
+  "window": 2,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "Correctly fixes 'CAIS Statement' and avoids the 'backhander' ASR trap, but suffers from mid-sentence paragraph breaks and ungrammatical verbatim leftovers ('which is he's building')."
+ },
+ {
+  "window": 2,
+  "setup": "sonnet2",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Leaves ASR errors uncorrected ('case letter', 'backhander papers', 'P risk') and ends an interrupted turn without punctuation."
+ },
+ {
+  "window": 2,
+  "setup": "luna2",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Reads smoothly, but leaves ASR errors uncorrected ('case statement', 'backhander papers', 'P-risk') and slightly trims speaker voice."
+ },
+ {
+  "window": 2,
+  "setup": "opus55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 6,
+  "overall": 8,
+  "note": "Very faithful and clean, though slightly over-paragraphed in David's monologue and leaves ASR errors ('case statement', 'backhander papers', 'P risk') unfixed."
+ },
+ {
+  "window": 2,
+  "setup": "ds2",
+  "readability": 5,
+  "faithfulness": 5,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "Inverts David's core meaning by inserting 'not' ('has not been a common knowledge issue'), splits a sentence across paragraphs, and leaves heavy verbal clutter and ASR errors."
+ },
+ {
+  "window": 3,
+  "setup": "lunapro2",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Misinterprets the ASR error 'Case Letter' (CAIS letter) as a person named 'Case' ('Case and I instigated it') and drops Austin's initial mention of the Frame Fellowship."
+ },
+ {
+  "window": 3,
+  "setup": "sonnet2",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "Drops the reference to David instigating the CAIS letter and leaves the ASR error 'ACC startups' (likely AI safety or e/acc) unaddressed."
+ },
+ {
+  "window": 3,
+  "setup": "opus55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Leaves too much verbal clutter ('Yeah, yeah', 'or whatever') and leaves the ASR error 'ACC startups' unfixed while dropping the specific reference to the CAIS letter."
+ },
+ {
+  "window": 3,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Contains an awkward unpunctuated statement ('you think grantor'), misspells 'Silverbrook' as 'Silverbook', and leaves 'ACC startups' unfixed."
+ },
+ {
+  "window": 3,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "Incorrectly changes the venue 'Lighthaven' to 'Lightcone' and misspells 'Silverbrook' as 'Silverbook', though it impressively catches the 'CAIS statement' ASR error."
+ },
+ {
+  "window": 3,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "Excellent prose and smartly catches 'CAIS statement', but erroneously changes the venue 'Lighthaven' to 'Lightcone' and misspells 'Silverbrook'."
+ },
+ {
+  "window": 3,
+  "setup": "ds2",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Under-edited with choppy punctuation, leftover filler, and uncorrected ASR errors like 'case letter' and 'ACC startups'."
+ },
+ {
+  "window": 3,
+  "setup": "prod",
+  "readability": 6,
+  "faithfulness": 5,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "Drops David's interjections so Austin says 'Thank you' to himself, leaves an incomplete sentence trailing off, and mangles 'Silverbrook' into 'Selbrooke'."
+ },
+ {
+  "window": 3,
+  "setup": "luna2",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Reorders Austin's sentences in a way that garbles who instigated what, and leaves 'CAIS' spelled phonetically as 'case statement'."
+ },
+ {
+  "window": 3,
+  "setup": "luna2-low",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "Very clean read, but slightly alters the meaning of Austin's comparison between David instigating the CAIS ('case') statement and Austin instigating Frame Fellowship."
+ },
+ {
+  "window": 3,
+  "setup": "haiku2",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Leaves the ASR error 'Maps' instead of 'MATS' in the first paragraph, 'Case' instead of 'CAIS', and ends with a grammatically incomplete 'between a... researcher' clause."
+ },
+ {
+  "window": 5,
+  "setup": "sonnet2",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "Drops Austin's initial mention that Scott Alexander alone was the main person to get, and removes Katja's brief affirmative response about CRM while folding Austin's follow-up into one turn."
+ },
+ {
+  "window": 5,
+  "setup": "opus55-ctx-chunk",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 6,
+  "note": "Leaves too much verbal clutter, stutters ('organ, uh, kidney donation'), and trailing fragments ('when you say, oh, can you...'), while awkwardly dropping Katja's line between two consecutive Austin turns."
+ },
+ {
+  "window": 5,
+  "setup": "haiku2",
+  "readability": 7,
+  "faithfulness": 5,
+  "accuracy": 6,
+  "overall": 5,
+  "note": "Quietly reverses Austin's 'downward incentive gradient' to 'upward incentive gradient' and drops Scott Alexander's name from the first clause ('thought about who the most important people to get were, and I think mostly that was it')."
+ },
+ {
+  "window": 5,
+  "setup": "prod",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 9,
+  "overall": 7,
+  "note": "Over-condenses into summary in several places, stripping Austin's conversational voice and dropping details like his explanation of what sponsors do."
+ },
+ {
+  "window": 5,
+  "setup": "luna2",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Misspells 'Zvi Mowshowitz' as 'Zvi Mowshovitz', drops the specific 'kidney' detail of Scott's donation, and cuts Katja's affirmative response leaving consecutive Austin paragraphs."
+ },
+ {
+  "window": 5,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "Cleanly preserves voice and fixes all ASR errors ('prediction markets', 'kidney donation', names), with only minor omission of Katja's brief interjection answering Austin's CRM question."
+ },
+ {
+  "window": 5,
+  "setup": "ds2",
+  "readability": 3,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 4,
+  "note": "Suffers from broken mid-sentence paragraph splits ('turned out to be organ / donation'), starts mid-sentence lowercase, and leaves distracting verbal clutter throughout."
+ },
+ {
+  "window": 5,
+  "setup": "lunapro2",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "Smooths out Austin's distinctive conversational voice slightly too much, drops the 'kidney' specification, and cuts Katja's response to leave an unanswered question across two Austin paragraphs."
+ },
+ {
+  "window": 5,
+  "setup": "luna2-low",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Misspells 'Zvi Mowshowitz' as 'Zvi Moshkovitz' and drops the key phrase 'at least about prediction markets' rather than fixing the ASR error 'principal markets'."
+ },
+ {
+  "window": 5,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 7,
+  "note": "Retains awkward grammar ('because I get my surgery') and an unfinished fragment ('when you say, can you—'), plus drops Katja's answer between consecutive Austin turns."
+ },
+ {
+  "window": 5,
+  "setup": "luna-fast",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 7,
+  "overall": 6,
+  "note": "Over-corrects Austin's own words ('contact relation manager') to 'customer relationship management' and omits the 'kidney' detail as well as Katja's brief reply."
+ },
+ {
+  "window": 6,
+  "setup": "prod",
+  "readability": 7,
+  "faithfulness": 5,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Over-condenses several passages—completely dropping the mention of hiring Saul for Manifest—and misspells Manifund as 'Mana Fund' while cutting off mid-sentence at the end."
+ },
+ {
+  "window": 6,
+  "setup": "luna2-low",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Reads smoothly, but leaves key ASR errors uncorrected ('ASX mini-grants' instead of ACX, and 'Sol' instead of Saul)."
+ },
+ {
+  "window": 6,
+  "setup": "ds2",
+  "readability": 3,
+  "faithfulness": 7,
+  "accuracy": 4,
+  "overall": 3,
+  "note": "Leaves heavy verbal clutter, typos, and nonsensical raw ASR ('be its 1, 2, 3'), while miscorrecting ACX mini-grants to 'AI safety mini grants'."
+ },
+ {
+  "window": 6,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 9,
+  "note": "Cleanly edited and accurate, though smoothing 'it's 1, 2, 3' to 'its own thing' loses the specific '501(c)(3)' detail and 'Just Right' should be 'Just Write'."
+ },
+ {
+  "window": 6,
+  "setup": "luna2",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 4,
+  "overall": 6,
+  "note": "Fails to fix multiple ASR errors ('ASX', 'Sol', 'Manfest') and erroneously changes Austin's later reference to Manifest into 'Manifund'."
+ },
+ {
+  "window": 6,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 4,
+  "accuracy": 9,
+  "overall": 5,
+  "note": "Drops Austin's entire opening explanation of Akshay and Frame Fellowship, leaving 'him' in the first sentence without a referent."
+ },
+ {
+  "window": 6,
+  "setup": "sonnet2",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "Preserves voice and fixes major entity names well, though it drops the garbled '501(c)(3)' phrase rather than decoding it and leaves 'Just Right' uncorrected."
+ },
+ {
+  "window": 6,
+  "setup": "lunapro2",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Well-edited for flow and faithfulness, but misses the ASR mishearings 'ASX mini grants', 'Sol', and 'Just Right'."
+ },
+ {
+  "window": 6,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 7,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Leaves the nonsensical ASR error 'spin out Frame Fellowship to be 1, 2, 3' verbatim and miscorrects 'Manfuns' to 'Manifold'."
+ },
+ {
+  "window": 6,
+  "setup": "opus55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "Excels at accuracy—uniquely decoding 'it's 1, 2, 3' as 'its own 501(c)(3)'—with only minor leftover spoken fragments like 'A bunch of people who have... I don't know'."
+ },
+ {
+  "window": 6,
+  "setup": "haiku2",
+  "readability": 7,
+  "faithfulness": 5,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "Distorts meaning by turning Austin's 'some of them are like, yeah, I would love to hire them' into 'some of them say, yeah, I would love to hire them', while leaving 'ASX' uncorrected and inserting Saul's unstated surname."
+ },
+ {
+  "window": 7,
+  "setup": "opus55-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 7,
+  "note": "Leaves trailing fragments and verbal clutter like 'I thought it was just me, but.' and 'Where's the, you know?'."
+ },
+ {
+  "window": 7,
+  "setup": "lunapro2",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Fails to fix the ASR error 'AICT' (for 'AI safety') and duplicates Katja saying 'disagreeableness' before and after Austin's interjection."
+ },
+ {
+  "window": 7,
+  "setup": "ds2",
+  "readability": 4,
+  "faithfulness": 9,
+  "accuracy": 5,
+  "overall": 4,
+  "note": "Leaves uncorrected ASR error 'AICT' along with ungrammatical verbatim clutter ('some amount of it's expressing', 'do that kind.')."
+ },
+ {
+  "window": 7,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "Leaves the dangling fragment 'I thought it was just me, but.' and unnecessarily repeats Austin's speaker label across consecutive paragraphs."
+ },
+ {
+  "window": 7,
+  "setup": "prod",
+  "readability": 8,
+  "faithfulness": 5,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Introduces word substitutions and invented phrasing ('products' instead of 'projects', 'for such-and-such reason') while dropping Austin's 'I thought it was just me' interjection."
+ },
+ {
+  "window": 7,
+  "setup": "luna2-low",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Fails to correct the ASR error 'AICT' to 'AI safety' and retains the aborted fragment 'So that’s the reason we’re—disagreeableness.'"
+ },
+ {
+  "window": 7,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 7,
+  "accuracy": 8,
+  "overall": 6,
+  "note": "Drops Austin's 'I thought it was just me' interjection entirely, repeats consecutive speaker labels, and leaves trailing clutter like 'Where's the, you know?'."
+ },
+ {
+  "window": 7,
+  "setup": "luna-fast",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "Cleanly edited and accurate on terms, but mishandles crosstalk by having Katja say 'disagreeableness' twice around Austin's 'I like that' alongside an unfinished 'we're—' fragment."
+ },
+ {
+  "window": 7,
+  "setup": "sonnet2",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "Leaves the dangling 'I thought it was just me, but.' fragment and repeatedly re-labels consecutive paragraphs spoken by the same speaker."
+ },
+ {
+  "window": 7,
+  "setup": "luna2",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "Artificially duplicates Katja saying 'Disagreeableness' before and after Austin's interjection and slightly flattens conversational voice ('I think' for 'I was like')."
+ },
+ {
+  "window": 7,
+  "setup": "haiku2",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 7,
+  "note": "Leaves noticeable verbal clutter in the final paragraph ('and I'm like, yeah, and I'm just like, actually, well') as well as the trailing 'but.' on Austin's first line."
+ },
+ {
+  "window": 0,
+  "setup": "lunapro2",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Fails to reconcile the ASR mishearing 'Jesper' with 'Just Right' later in the excerpt, and leaves in abrupt crosstalk fragments like 'I don't...'."
+ },
+ {
+  "window": 0,
+  "setup": "prod",
+  "readability": 7,
+  "faithfulness": 2,
+  "accuracy": 2,
+  "overall": 2,
+  "note": "Fabricates dialogue and misattributes speakers during David's entrance, invents 'Claude' for 'software', and fails to fix 'last round' to 'LessWrong'."
+ },
+ {
+  "window": 0,
+  "setup": "luna2-low",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 9,
+  "note": "Slightly over-interprets 'pause and stop stuff' as 'PauseAI and stopping AI' and turns Katja's declarative confirmation into a question."
+ },
+ {
+  "window": 0,
+  "setup": "opus55-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 7,
+  "note": "Leaves in clunky false starts and self-corrections ('pretty good website, again, just by—sorry, when I say pretty good...') as well as repetitive 'right?' fillers."
+ },
+ {
+  "window": 0,
+  "setup": "ds2",
+  "readability": 4,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "Severely under-edited, retaining broken syntax, false starts, the 'Jesper'/'Just Right' inconsistency, and ASR errors like 'ran with these guys'."
+ },
+ {
+  "window": 0,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "Leaves minor leftover clutter during the interruption ('I don't.', 'Yeah, yeah.') and fails to fix 'last introduction' to 'last-minute introduction'."
+ },
+ {
+  "window": 0,
+  "setup": "luna-fast",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Leaves the 'Jesper' versus 'Just Right' website name inconsistent and inserts 'PauseAI' where the speaker only said 'pause'."
+ },
+ {
+  "window": 0,
+  "setup": "sonnet2",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "Retains Austin's cut-off fragment 'I don't.' as a standalone sentence and leaves the minor error 'last introduction' uncorrected."
+ },
+ {
+  "window": 0,
+  "setup": "luna2",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Fails to reconcile 'Jesper' with 'Just Right' and over-specifies 'pause and stop stuff' as 'PauseAI and stop stuff'."
+ },
+ {
+  "window": 0,
+  "setup": "haiku2",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Leaves 'Jesper'/'Just Right' inconsistent alongside uncorrected errors like 'ran with these guys', and awkwardly restructures Austin's self-correction in paragraph two."
+ },
+ {
+  "window": 0,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 6,
+  "note": "Leaves heavy verbal clutter, false starts, and broken syntax in the opening paragraphs despite accurately fixing names and terms."
+ },
+ {
+  "window": 1,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "It repeats Austin's speaker label across four consecutive short paragraphs and slightly over-smooths minor hedges like 'like a year ago'."
+ },
+ {
+  "window": 1,
+  "setup": "lunapro2",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "It fails to correct the ASR error 'stay on people’s surfaces' (for sofas or couches) and slightly softens Austin's claim from 'is' to 'might be'."
+ },
+ {
+  "window": 1,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 6,
+  "note": "It leaves the ASR error 'stay on people's surfaces' uncorrected and ends one of Austin's turns with an unpunctuated dangling 'or'."
+ },
+ {
+  "window": 1,
+  "setup": "haiku2",
+  "readability": 4,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It leaves broken raw-transcript artifacts ('compared to you, me', 'Maybe that's the important.', and an unpunctuated trailing 'or') alongside the ASR error 'people's surfaces'."
+ },
+ {
+  "window": 1,
+  "setup": "ds2",
+  "readability": 2,
+  "faithfulness": 4,
+  "accuracy": 4,
+  "overall": 3,
+  "note": "It leaves heavy verbatim filler throughout while dropping Austin's 'Or even now' interjection and his crucial transition 'I want to hear the bells'."
+ },
+ {
+  "window": 1,
+  "setup": "luna2-low",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 10,
+  "overall": 9,
+  "note": "It repeats Austin's speaker tag across consecutive paragraphs and drops the hedge in 'like a year ago', though it is otherwise nearly flawless."
+ },
+ {
+  "window": 1,
+  "setup": "sonnet2",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "It assigns 'I want to hear the bells' to a generic 'Speaker:' label, leaves 'people's surfaces' uncorrected, and leaves unpunctuated fragments like 'Yeah, I like the'."
+ },
+ {
+  "window": 1,
+  "setup": "opus55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "It leaves noticeable verbal clutter and false starts in the text, such as 'So it felt... Well,' and 'Absolutely. Cool. Anyways,'."
+ },
+ {
+  "window": 1,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "It turns Austin's trailing question about ringing the bells in a public place into a declarative statement and retains minor conversational filler."
+ },
+ {
+  "window": 1,
+  "setup": "prod",
+  "readability": 6,
+  "faithfulness": 2,
+  "accuracy": 2,
+  "overall": 2,
+  "note": "It commits severe speaker misattributions—giving David's lines to Katja and Katja's COVID nurses idea to Austin—while deleting both the transition to the bells and the BLM exchange."
+ },
+ {
+  "window": 1,
+  "setup": "luna2",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "It fabricates an ending for Austin's interrupted sentence ('Yeah, I mean, I like the bells.') and softens his point about what matters from 'is' to 'might be'."
+ }
+]

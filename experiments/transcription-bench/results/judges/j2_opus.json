@@ -1,0 +1,938 @@
+[
+ {
+  "window": 1,
+  "setup": "ds-fast",
+  "readability": 7,
+  "faithfulness": 7,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Drops Austin's 'Or even now' interjection, so David's 'Maybe even now' has nothing to answer, and it leaves the ASR error 'surfaces' uncorrected."
+ },
+ {
+  "window": 1,
+  "setup": "opus55-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "Very clean and faithful, correctly fixes 'sofas' and keeps every exchange; its only flaw is keeping the trivial dangling 'Yeah, I like the...'."
+ },
+ {
+  "window": 1,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 6,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Misattributes Austin's 'I want to hear the bells' to David, folds Austin's 'Or even now' into David's line, keeps 'you, me' and 'surfaces' uncorrected, and moves 'I guess' into Katja's surfaces sentence."
+ },
+ {
+  "window": 1,
+  "setup": "ds-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 6,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Attributes a garbled fragment 'the bells' to Katja instead of Austin's 'I want to hear the bells,' and merges Austin's interjection into David's speech."
+ },
+ {
+  "window": 1,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "Polished, with 'couches' fixed, but trims some hedging and asides (e.g. 'Cool', 'So it felt') slightly more than needed."
+ },
+ {
+  "window": 1,
+  "setup": "luna-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "Clean and faithful but leaves the ASR error 'surfaces' instead of 'sofas'."
+ },
+ {
+  "window": 1,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 6,
+  "faithfulness": 7,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Invents the surname 'David Krueger', merges Austin's 'Or even now' into David's turn, and keeps the clutter 'you, me' / 'you can do this'."
+ },
+ {
+  "window": 1,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "Readable, but leaves 'surfaces' uncorrected, changes Katja's line to 'we kind of expected', and drops David's 'So it felt' trail."
+ },
+ {
+  "window": 1,
+  "setup": "sonnet46-legacy",
+  "readability": 7,
+  "faithfulness": 6,
+  "accuracy": 3,
+  "overall": 4,
+  "note": "Uses raw SPEAKER labels instead of names, leaves 'surfaces', and drops 'I want to hear the bells' and David's bell comment, making the transition to bells confusing."
+ },
+ {
+  "window": 1,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 7,
+  "faithfulness": 4,
+  "accuracy": 4,
+  "overall": 4,
+  "note": "Introduces many invented changes ('How about even now?', 'Maybe that's what we need more', 'had to try out', 'pursue', 'actively', 'subgroups', 'first one') and adds a spurious Austin 'Yeah' line."
+ },
+ {
+  "window": 1,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "Excellent and faithful with 'couches' fixed, though 'you two' is an interpretive fix of 'you, me' and the 'I like the' fragment is dropped."
+ },
+ {
+  "window": 1,
+  "setup": "prod",
+  "readability": 8,
+  "faithfulness": 3,
+  "accuracy": 2,
+  "overall": 3,
+  "note": "Over-condensed: gives Katja's COVID idea to Austin, cuts the BLM exchange and the bell-sampling lines, and merges David's line into Katja's."
+ },
+ {
+  "window": 1,
+  "setup": "ds-ctx-chunk10",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Faithful but leaves 'surfaces' and some clutter ('you know', 'and then—or like', trailing 'Yeah')."
+ },
+ {
+  "window": 7,
+  "setup": "sonnet46-legacy",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "It leaves generic SPEAKER_00/01 labels instead of Austin and Katja, drops Austin's 'I thought it was just me' interjection, and adds 'reasoning'."
+ },
+ {
+  "window": 7,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "The garbled fragment 'So that's the reason we're, kind of, disagreeableness' is left uncleaned."
+ },
+ {
+  "window": 7,
+  "setup": "luna-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "It is polished but a bit condensed, and it rephrases 'disagreeableness' as 'that's where the disagreement comes from' and moves 'partly' in a way that shifts the meaning."
+ },
+ {
+  "window": 7,
+  "setup": "ds-ctx-chunk",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 6,
+  "note": "It is near-verbatim with leftover clutter such as 'what leads to', 'I have some amount of it's expressing disagreement' and 'that's the reason we're—'."
+ },
+ {
+  "window": 7,
+  "setup": "prod",
+  "readability": 7,
+  "faithfulness": 5,
+  "accuracy": 6,
+  "overall": 5,
+  "note": "It invents 'that's not quite right, for such-and-such reason', changes 'projects' to 'products', and drops Austin's interjection."
+ },
+ {
+  "window": 7,
+  "setup": "opus55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "It is well cleaned, with only minor residue like the trailing 'but.' and 'So that's the reason.'"
+ },
+ {
+  "window": 7,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 6,
+  "note": "Heavy uncleaned clutter remains, plus the awkward invented ending 'has a room to do that kind.'"
+ },
+ {
+  "window": 7,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "It drops Austin's 'I thought it was just me' interjection and ends on the fragment 'that kind.'"
+ },
+ {
+  "window": 7,
+  "setup": "ds-fast",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It keeps the uncorrected ASR error 'AICT' and much verbal clutter."
+ },
+ {
+  "window": 7,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "It is clean and faithful, with slight trimming such as the dropped 'partly'."
+ },
+ {
+  "window": 7,
+  "setup": "ds-ctx-chunk10",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 6,
+  "note": "It leaves much raw clutter in place, e.g. 'what leads to' and 'it's expressing disagreement'."
+ },
+ {
+  "window": 7,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 3,
+  "faithfulness": 4,
+  "accuracy": 2,
+  "overall": 3,
+  "note": "It misattributes 'That was just me' to Katja and is riddled with errors ('fight', 'immersed', 'There are proposals for it') and fillers."
+ },
+ {
+  "window": 7,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "It is clean overall, but the dangling 'So that's the reason we're—' remains."
+ },
+ {
+  "window": 0,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "Clean and faithful with consistent JustWrite and LessWrong fixes, but leaves the ASR error 'ran with these guys' uncorrected."
+ },
+ {
+  "window": 0,
+  "setup": "prod",
+  "readability": 7,
+  "faithfulness": 3,
+  "accuracy": 3,
+  "overall": 3,
+  "note": "Invents 'asking Claude', gives Austin's 'movement building for pause and stop' line to Katja, turns David's 'should I be here?' into invented Katja speech, and keeps 'last round' and 'Jesprite'."
+ },
+ {
+  "window": 0,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Invents the surname 'David Krueger', leaves 'Jesper', 'ran with' and 'last introduction' uncorrected, and keeps clutter like 'the importance is important'."
+ },
+ {
+  "window": 0,
+  "setup": "opus55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "Strong, readable edit with good ASR fixes; only minor liberties, such as 'I would go talk' in place of 'you should go talk'."
+ },
+ {
+  "window": 0,
+  "setup": "sonnet46-legacy",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 3,
+  "overall": 5,
+  "note": "Keeps raw SPEAKER_xx labels instead of names, leaves 'Jesper' uncorrected, drops the 'I'm sorry'/'I don't' exchange, and changes 'essays' to 'blog posts'."
+ },
+ {
+  "window": 0,
+  "setup": "luna-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "Clean, with good PauseAI/StopAI and LessWrong fixes, but recasts Austin's direct address as 'David can save himself' and trims some content."
+ },
+ {
+  "window": 0,
+  "setup": "ds-ctx-chunk",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Retains false starts ('how do you make a—you can make a pretty good website, again, just by—sorry') and leaves 'ran with' and 'last introduction' uncorrected."
+ },
+ {
+  "window": 0,
+  "setup": "ds-fast",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Mistranscribes the site as 'Jasper' and later 'Just Right', keeps 'ran with' and 'last introduction', and retains leftover false starts."
+ },
+ {
+  "window": 0,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "Clean and consistent edit; leaves 'last introduction' uncorrected but is otherwise solid."
+ },
+ {
+  "window": 0,
+  "setup": "ds-ctx-chunk10",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Near-verbatim clutter with false starts kept, plus uncorrected 'ran with' and 'last introduction'."
+ },
+ {
+  "window": 0,
+  "setup": "luna-fast",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Mangles the topic into 'PauseAI and stopping stuff', leaves 'Jesper' uncorrected, and changes 'essays' to 'blog posts'."
+ },
+ {
+  "window": 0,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Keeps false starts and changes 'I don't.' to 'I don't know.', otherwise has good name and ASR fixes."
+ },
+ {
+  "window": 0,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 6,
+  "faithfulness": 2,
+  "accuracy": 3,
+  "overall": 2,
+  "note": "Invents content throughout: 'Claude Code', 'That's a good website', 'I don't mind', 'dragged these guys into the hall', 'who cares?', and 'you introduce yourself'."
+ },
+ {
+  "window": 3,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Fixes the CAIS letter and Lighthaven, but leaves the ASR errors 'EA and ACC' and 'Silverbrook' uncorrected."
+ },
+ {
+  "window": 3,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 7,
+  "faithfulness": 5,
+  "accuracy": 2,
+  "overall": 3,
+  "note": "Austin and David are swapped throughout, so every line is misattributed, and 'I think we'll be there' becomes 'people will be there.'"
+ },
+ {
+  "window": 3,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 6,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Drops the CAIS letter reference and Austin's 'No, I understand,' and keeps 'grantor' and 'EA and ACC.'"
+ },
+ {
+  "window": 3,
+  "setup": "sonnet46-legacy",
+  "readability": 7,
+  "faithfulness": 6,
+  "accuracy": 3,
+  "overall": 4,
+  "note": "Keeps the raw SPEAKER labels, drops several lines (including the CAIS letter and David's 'we'll be there'), and leaves 'Light Haven' and 'Silverbrook.'"
+ },
+ {
+  "window": 3,
+  "setup": "ds-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "'Case statement' is only half-corrected to CAIS, 'Frames Fellowship' adds an s, and some verbal clutter remains."
+ },
+ {
+  "window": 3,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Changes the venue Lighthaven to Lightcone, which is wrong."
+ },
+ {
+  "window": 3,
+  "setup": "ds-fast",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Leaves 'Case letter' and 'Silverbrook,' swaps in Lightcone for Lighthaven, and keeps repetitions like 'I think we'll, I think we'll.'"
+ },
+ {
+  "window": 3,
+  "setup": "luna-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 6,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Invents an address to 'Katja' while Austin is talking to David, and drops the CAIS letter reference."
+ },
+ {
+  "window": 3,
+  "setup": "prod",
+  "readability": 6,
+  "faithfulness": 3,
+  "accuracy": 3,
+  "overall": 3,
+  "note": "Over-condensed: it drops Austin's question and David's replies, leaving a dangling 'Thank you,' and misspells Silverbook as 'Selbrooke.'"
+ },
+ {
+  "window": 3,
+  "setup": "ds-ctx-chunk10",
+  "readability": 3,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 4,
+  "note": "Barely edited, so many 'like's and false starts remain, and 'Case letter' is left uncorrected."
+ },
+ {
+  "window": 3,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Adds the surname 'Krueger' without basis and leaves 'case letter,' 'Light Haven,' and 'Silverbrook' uncorrected."
+ },
+ {
+  "window": 3,
+  "setup": "opus55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Drops 'No, I understand' and the CAIS letter, and keeps 'EA and ACC' and 'Silverbrook.'"
+ },
+ {
+  "window": 3,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Very clean, but changes the venue to Lightcone and smooths a few phrasings a little beyond Austin's voice."
+ },
+ {
+  "window": 5,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "Clean and faithful, with ASR errors fixed; it only lightly trims minor asides such as the implied 'prediction markets' in Scott's talk."
+ },
+ {
+  "window": 5,
+  "setup": "sonnet46-legacy",
+  "readability": 7,
+  "faithfulness": 6,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "It leaves generic SPEAKER labels, rewrites 'downward incentive gradient' as 'prestige incentive gradient', and breaks a paragraph mid-word at 'kidney / donation'."
+ },
+ {
+  "window": 5,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "It replaces the speaker's own 'contact relation manager' with 'customer relationship management' and reduces 'kidney donation' to a generic 'organ donation'."
+ },
+ {
+  "window": 5,
+  "setup": "prod",
+  "readability": 8,
+  "faithfulness": 5,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Over-condensed: it drops the sponsor description and Scott's scheduling details, misrenders the interjection as 'tell me if I'm cutting you off', and appends 'emails'."
+ },
+ {
+  "window": 5,
+  "setup": "ds-ctx-chunk10",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 6,
+  "note": "It keeps leftover clutter ('right?', 'I get my surgery'), splits 'organ / donation' across paragraphs, and loses the 'kidney' correction."
+ },
+ {
+  "window": 5,
+  "setup": "ds-ctx-chunk",
+  "readability": 4,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 5,
+  "note": "Heavy leftover clutter and a garbled 'top three... was... were the people who were like' sentence, plus the truncated 'talk about prediction'."
+ },
+ {
+  "window": 5,
+  "setup": "luna-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 6,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Clean, but it drops the opening point that pitching isn't just hiring and reduces 'kidney donation' to 'organ donation'."
+ },
+ {
+  "window": 5,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 4,
+  "accuracy": 5,
+  "overall": 4,
+  "note": "It flips 'downward' to 'upward incentive gradient', garbles the Scott Alexander line ('mostly that was it'), keeps the 'no, no, no...' string, and adds content beyond the excerpt."
+ },
+ {
+  "window": 5,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 6,
+  "note": "Barely edited: verbal clutter remains and the 'organ— / kidney donation' correction is split across paragraphs."
+ },
+ {
+  "window": 5,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 7,
+  "faithfulness": 3,
+  "accuracy": 4,
+  "overall": 4,
+  "note": "It invents a 'Yes. Salesforce?' line for Katja, changes 'combination' to 'confirmation', and changes 'we wanted to see him' to 'lots of people'."
+ },
+ {
+  "window": 5,
+  "setup": "opus55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "Faithful, but it retains fillers like 'uh', 'you know', and 'no, no, no'."
+ },
+ {
+  "window": 5,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "Clean and faithful; a few minor mannerisms remain ('I get my surgery', 'conference thing')."
+ },
+ {
+  "window": 5,
+  "setup": "ds-fast",
+  "readability": 4,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It misspells Zvi Mowshowitz as 'Moshkowitz', leaves heavy clutter, and has a run-on 'top three... were the people who were like' sentence and split paragraphs."
+ },
+ {
+  "window": 2,
+  "setup": "ds-fast",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "Several ASR errors are left uncorrected ('Case letter', 'backhander papers', 'p(doom) risk'), and one paragraph break falls mid-sentence."
+ },
+ {
+  "window": 2,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "'case statement', 'backhander papers' and 'P risk' remain uncorrected, and some run-on clutter is retained."
+ },
+ {
+  "window": 2,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "It merges Austin's turns and drops David's 'Okay, like if it happened' interjection, though it correctly fixes the CAIS letter and background papers."
+ },
+ {
+  "window": 2,
+  "setup": "prod",
+  "readability": 6,
+  "faithfulness": 4,
+  "accuracy": 3,
+  "overall": 4,
+  "note": "It over-condenses and misattributes Austin's 'if it happened… 20% p(doom)' lines to David, with an odd mid-sentence paragraph split."
+ },
+ {
+  "window": 2,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 6,
+  "faithfulness": 3,
+  "accuracy": 4,
+  "overall": 3,
+  "note": "It invents 'we're still doomed, please' and truncates after Austin's first turn, dropping the entire Plan A exchange."
+ },
+ {
+  "window": 2,
+  "setup": "ds-ctx-chunk",
+  "readability": 3,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 4,
+  "note": "It is barely edited, leaving pervasive 'like/you know/um' fillers and uncorrected ASR errors."
+ },
+ {
+  "window": 2,
+  "setup": "luna-fast",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "The awkward invented phrasing 'Scott Alexander released Scott Alexander's grantmaker survey' stands out, and 'backhander papers' is kept."
+ },
+ {
+  "window": 2,
+  "setup": "opus55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "It reads well, but 'case statement', 'backhander papers' and 'P risk' are left uncorrected."
+ },
+ {
+  "window": 2,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "It corrects CAIS and p(doom) well, but one paragraph break splits a sentence ('energy, / And a lot of people')."
+ },
+ {
+  "window": 2,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "It is strong overall, but 'backhander papers' remains and it slightly trims 'kind of looking to it a bit'."
+ },
+ {
+  "window": 2,
+  "setup": "ds-ctx-chunk10",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "The edit is light, so long run-on paragraphs and filler remain, along with uncorrected 'case statement'/'backhander'/'P risk'."
+ },
+ {
+  "window": 2,
+  "setup": "sonnet46-legacy",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 3,
+  "overall": 5,
+  "note": "Speaker labels are left as SPEAKER_02/00 rather than names, and it invents 'Sorry, let me back up'."
+ },
+ {
+  "window": 2,
+  "setup": "luna-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 5,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It drops David's key point about educating people that stopping is achievable, and it invents 'back-of-the-envelope papers'."
+ },
+ {
+  "window": 6,
+  "setup": "prod",
+  "readability": 8,
+  "faithfulness": 5,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It renders Manifund as \"Mana Fund\" and drops Saul's hiring for Manifest and other details, condensing heavily toward summary."
+ },
+ {
+  "window": 6,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "It correctly fixes 501(c)(3) and ACX, but \"Frames Fellowship\" and \"Google Sheets\" are slightly off, and some clutter remains (\"Like I said... There's a bunch of people who have...\")."
+ },
+ {
+  "window": 6,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 7,
+  "overall": 6,
+  "note": "It is near-verbatim, with long run-on paragraphs and leftover clutter (\"Yeah, yeah\", \"like\"), and leaves \"Sol\" uncorrected."
+ },
+ {
+  "window": 6,
+  "setup": "luna-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "It is clean and readable but leaves \"ASX\" uncorrected and slightly reshapes the fellows remark into a definite claim."
+ },
+ {
+  "window": 6,
+  "setup": "ds-fast",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It keeps the ASR errors \"ASX\" and \"Sol\", and its paragraph breaks fall mid-sentence, leaving choppy, cluttered text."
+ },
+ {
+  "window": 6,
+  "setup": "ds-ctx-chunk10",
+  "readability": 7,
+  "faithfulness": 7,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "It miscorrects ACX to \"AI safety mini-grants\" and omits the Akshay/Frame Fellowship opening."
+ },
+ {
+  "window": 6,
+  "setup": "ds-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "It mistakenly changes ACX to \"AI safety mini grants\"; otherwise it is a reasonable light edit."
+ },
+ {
+  "window": 6,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 5,
+  "accuracy": 7,
+  "overall": 5,
+  "note": "It drops the explanation that Akshay is technically a Manifund employee, so \"him\" has no referent, and its paragraphs break mid-sentence."
+ },
+ {
+  "window": 6,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "It is solid overall, but the line \"I would love to hire them if they're currently a fellow\" muddles the meaning, and minor filler (\"So that kind of, you know\") remains."
+ },
+ {
+  "window": 6,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "It leaves \"spin out Frame Fellowship to be 1, 2, 3\" uncorrected and wrongly writes \"run all of Manifold.\""
+ },
+ {
+  "window": 6,
+  "setup": "opus55-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "It is clean and faithful and correctly fixes 501(c)(3), ACX, Saul, and Manifund; only minor residual hedges remain."
+ },
+ {
+  "window": 6,
+  "setup": "sonnet46-legacy",
+  "readability": 7,
+  "faithfulness": 7,
+  "accuracy": 3,
+  "overall": 4,
+  "note": "It leaves speaker labels unresolved (SPEAKER_00/01), introduces the error \"FLAME Fellowship\", keeps \"Sol\", and adds the invented phrase \"brought him on.\""
+ },
+ {
+  "window": 6,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 6,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "It is polished, but it over-tightens: it drops the hedge on \"formally hired\", recasts the fellows remark, and garbles the Twitter/link sentence's meaning."
+ },
+ {
+  "window": 4,
+  "setup": "ds-fast",
+  "readability": 5,
+  "faithfulness": 7,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Austin's 'All right, thanks, David' and camera remarks are misattributed to David, and 'biased proportional' and 'Great conversation on is' are left uncorrected."
+ },
+ {
+  "window": 4,
+  "setup": "prod",
+  "readability": 7,
+  "faithfulness": 3,
+  "accuracy": 2,
+  "overall": 3,
+  "note": "Severe misattribution: David's temperature-knob and data-center lines go to Katja, so Austin's 'talk to David' no longer makes sense; it also has 'funny thing', 'civils', and an Open Phil substitution."
+ },
+ {
+  "window": 4,
+  "setup": "sonnet46-legacy",
+  "readability": 8,
+  "faithfulness": 5,
+  "accuracy": 3,
+  "overall": 4,
+  "note": "Raw SPEAKER labels are kept and a nonexistent SPEAKER_05 is invented; it names the wrong Scott (Aaronson) and adds a reason David never gave."
+ },
+ {
+  "window": 4,
+  "setup": "luna-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 4,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "Meaning is changed: 'funding to Anthropic will be matched' reverses who gives the money, 'That's how I feel' is invented, and David's opening line is garbled."
+ },
+ {
+  "window": 4,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 6,
+  "note": "Mostly sound, but it keeps the 'got to run. Great conversation on is' garble and adds some phrasing that isn't in the raw ('how it should work')."
+ },
+ {
+  "window": 4,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "Best handling of 'since I've got to run. Great conversation' with correct attribution; it only adds a stray trailing fragment at the end."
+ },
+ {
+  "window": 4,
+  "setup": "ds-ctx-chunk",
+  "readability": 5,
+  "faithfulness": 7,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Austin's 'All right, thanks, David' is attributed to Katja, and the 'Yeah' interjections, 'like' fillers, and the 'bias' error are all retained."
+ },
+ {
+  "window": 4,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 6,
+  "faithfulness": 2,
+  "accuracy": 3,
+  "overall": 3,
+  "note": "Invents content ('Amodei and others might not know what to do', Katja's 'Oh, does it?', 'go back to affordances') and opens with a wrong-speaker 'What is that?'."
+ },
+ {
+  "window": 4,
+  "setup": "ds-ctx-chunk10",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Attribution is faithful and accurate, but the editing is light: 'like a bias proportional' and the 'got to run a great conversation on' garble remain."
+ },
+ {
+  "window": 4,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 5,
+  "faithfulness": 6,
+  "accuracy": 3,
+  "overall": 4,
+  "note": "Austin's coalition-building comment is attributed to David, who then says 'talk to David' about himself; filler interjections are also kept."
+ },
+ {
+  "window": 4,
+  "setup": "opus55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "Clean and correctly attributed with 'buys' restored; its only flaws are the minor 'disagree with epistemically' and the leftover 'Great conversation on is' clutter."
+ },
+ {
+  "window": 4,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Smooth, but it reinterprets David's line as 'run by people', which drops 'great conversation', and it cuts the closing 'back here' exchange."
+ },
+ {
+  "window": 4,
+  "setup": "luna-fast",
+  "readability": 8,
+  "faithfulness": 5,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "Replaces CG with LTFF, drops the Anthropic billions from the universalized-match idea, and keeps the 'biased' error while over-condensing."
+ }
+]

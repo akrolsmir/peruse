@@ -1,0 +1,1646 @@
+{
+ "setup": "sonnet55-ctx-chunk",
+ "ms": 67015.450191,
+ "cost": 0.47251575139999996,
+ "calls": [
+  {
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "ms": 35359,
+   "cost": 0.0042437514,
+   "in": 22761,
+   "out": 8428,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 1399,
+   "cost": 0.004632,
+   "in": 1741,
+   "out": 115,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 7792,
+   "cost": 0.021602,
+   "in": 3741,
+   "out": 1412,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 7868,
+   "cost": 0.020976,
+   "in": 3133,
+   "out": 1471,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 8112,
+   "cost": 0.020596,
+   "in": 3363,
+   "out": 1387,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 8119,
+   "cost": 0.02143,
+   "in": 3250,
+   "out": 1493,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 8156,
+   "cost": 0.023166,
+   "in": 3763,
+   "out": 1564,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 8517,
+   "cost": 0.02307,
+   "in": 3570,
+   "out": 1593,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 8623,
+   "cost": 0.022924,
+   "in": 3567,
+   "out": 1579,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 13055,
+   "cost": 0.02783,
+   "in": 2835,
+   "out": 2216,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 14183,
+   "cost": 0.030676,
+   "in": 3478,
+   "out": 2372,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 14431,
+   "cost": 0.030992,
+   "in": 3556,
+   "out": 2388,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 18819,
+   "cost": 0.036576,
+   "in": 3763,
+   "out": 2905,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 19695,
+   "cost": 0.037462,
+   "in": 3496,
+   "out": 3047,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 22552,
+   "cost": 0.041322,
+   "in": 3446,
+   "out": 3443,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 23467,
+   "cost": 0.046122,
+   "in": 3691,
+   "out": 3874,
+   "finish": "stop"
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "ms": 31651,
+   "cost": 0.058896,
+   "in": 3718,
+   "out": 5146,
+   "finish": "stop"
+  }
+ ],
+ "ctx": {
+  "speakers": {
+   "SPEAKER_00": "Austin Chen",
+   "SPEAKER_01": "Katja Grace",
+   "SPEAKER_02": "David",
+   "SPEAKER_03": "David",
+   "SPEAKER_04": "David",
+   "SPEAKER_05": "Austin Chen",
+   "SPEAKER_06": "David"
+  },
+  "glossary": [
+   "Austin Chen",
+   "Katja Grace",
+   "David",
+   "Firebell",
+   "Evitable",
+   "PauseAI",
+   "StopAI",
+   "Manifest",
+   "Manifold",
+   "Manifund",
+   "Frame Fellowship",
+   "Just Right -> JustWrite",
+   "Mox",
+   "MATS",
+   "EAG",
+   "CEA",
+   "EA",
+   "AI safety",
+   "existential risk",
+   "CAIS",
+   "Case -> CAIS",
+   "FLI",
+   "Coefficient Giving (CG)",
+   "Likeam Commons -> Longview Commons",
+   "Light Haven -> Lighthaven",
+   "Claude Code",
+   "Notion",
+   "Google Docs",
+   "BetterAuth",
+   "CRM",
+   "common knowledge",
+   "field building",
+   "community building",
+   "movement building",
+   "affordances",
+   "comms",
+   "memo",
+   "impact credit",
+   "impact markets",
+   "donor lottery",
+   "index fund",
+   "seed fund",
+   "p(doom)",
+   "moratorium",
+   "frontier AI",
+   "data centers",
+   "Overton window",
+   "Giving What We Can pledge",
+   "ALS ice bucket challenge",
+   "Occupy",
+   "Scott Alexander",
+   "Zvi Maschowitz -> Zvi Mowshowitz",
+   "Robin Hansen -> Robin Hanson",
+   "Saul Mun -> Saul Munn",
+   "Sam Altman",
+   "Aaron Silverbrook -> Aaron Silverbook",
+   "AI Futures Project",
+   "Plan A",
+   "Micro Revolution -> Marginal Revolution"
+  ],
+  "summary": "Katja Grace joins Austin Chen to unpack her post on affordances for movement-building: the concrete skills that let someone turn an idea into a website, memo, pitch, hire, or event. They get practical—Claude Code for a first website, memos as living project seeds, CRMs for outreach, and hiring as a matching problem—while David drops in to argue about Firebell, Evitable, and the difference between community building and field building.",
+  "chapters": [
+   {
+    "title": "Affordances for a movement",
+    "start": 0
+   },
+   {
+    "title": "Building a website with Claude Code",
+    "start": 77
+   },
+   {
+    "title": "David joins and the movement-building pipeline",
+    "start": 229
+   },
+   {
+    "title": "Community building vs field building",
+    "start": 447
+   },
+   {
+    "title": "Bells, dinners, and Firebell",
+    "start": 669
+   },
+   {
+    "title": "Viral actions and policy asks",
+    "start": 800
+   },
+   {
+    "title": "Grantmaker surveys and impact credit",
+    "start": 1112
+   },
+   {
+    "title": "Evitable's funding struggles",
+    "start": 1190
+   },
+   {
+    "title": "Stop/pause funds and public-facing risk",
+    "start": 1409
+   },
+   {
+    "title": "Fellowships, comms, and creator briefings",
+    "start": 1537
+   },
+   {
+    "title": "Billboards, ads, and funding diversity",
+    "start": 1768
+   },
+   {
+    "title": "Donor lotteries, index funds, and data centers",
+    "start": 1855
+   },
+   {
+    "title": "Back to websites, security, and memos",
+    "start": 2075
+   },
+   {
+    "title": "Pitching, CRMs, and outreach",
+    "start": 2515
+   },
+   {
+    "title": "Pitching famous people",
+    "start": 2899
+   },
+   {
+    "title": "Hiring and talent spotting",
+    "start": 3024
+   },
+   {
+    "title": "How Katja writes essays",
+    "start": 3299
+   },
+   {
+    "title": "Manifest, Firebell, and the already worried",
+    "start": 3713
+   },
+   {
+    "title": "Wrap-up",
+    "start": 3856
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "start": 2.9,
+   "speaker": "Austin Chen",
+   "text": "All right, so I wanted to sit down and talk with Katja, since Katja had a really interesting blog post about affordances. Even right before we got in here, we were talking about affordances that might help with building a movement, say a Pause or Stop movement. My guess is the way this would go is you can ask me questions for a bit, I can ask you questions for a bit, and maybe that's the rough structure of things. Do you want to start?"
+  },
+  {
+   "start": 32.2,
+   "speaker": "Katja Grace",
+   "text": "Sounds good. I think you commented on my blog post saying that four good affordances you have were, I think, writing a memo, pitching someone, cold or warm pitching, if I recall, making a website, and what's the fourth one? Oh yeah, hiring someone. I would say I have an affordance for a couple of those, but I would like to have affordances for all of them. And so I wonder, for instance, if you want a website, how do you do that?"
+  },
+  {
+   "start": 77.9,
+   "speaker": "Austin Chen",
+   "text": "Concretely, I think the way you do it these days is you're probably using Claude already, I assume. You go over to the Claude Code tab and you start by asking it to make you a website. And if you want, you can put in some descriptors. You've never made a website before, is that correct? Or?"
+  },
+  {
+   "start": 96.7,
+   "speaker": "Katja Grace",
+   "text": "I have made websites, but they're relatively low quality, I would say. I know how to make a bad website, really."
+  },
+  {
+   "start": 105,
+   "speaker": "Austin Chen",
+   "text": "And what kind of websites? Maybe zooming back a bit, is there a specific project that you would like a website for?"
+  },
+  {
+   "start": 114.1,
+   "speaker": "Austin Chen",
+   "text": "Like Firebell, for example?"
+  },
+  {
+   "start": 115.1,
+   "speaker": "Katja Grace",
+   "text": "Firebell, yeah."
+  },
+  {
+   "start": 116.5,
+   "speaker": "Austin Chen",
+   "text": "So, a few thoughts off the top of my head. There's something about websites that makes the thing seem more real. As with all branding and art, making a thing real is really important in the early stages of a project."
+  },
+  {
+   "start": 131.6,
+   "speaker": "Austin Chen",
+   "text": "On websites, we pay a lot of attention to things like the Manifest website. For example, for the JustWrite website, I spent a bit of time on how to make it look nice, because it helps people understand that it's a real thing. It can be more important to focus on the aesthetics, the branding, and the way the website comes across than maybe some rationalists would think by default. It's almost like a proof of work, I would say."
+  },
+  {
+   "start": 163.6,
+   "speaker": "Austin Chen",
+   "text": "So those are some background thoughts on why to invest a bunch into making websites. Then, how do you make one? You can make a pretty default website by asking software to make it for you. It might look sloppy, and then you should go talk to somebody who makes lots of websites and ask how to make it look less sloppy. I think that's the approximate way to make a website."
+  },
+  {
+   "start": 189.8,
+   "speaker": "Katja Grace",
+   "text": "Okay, so for that part, you would talk to a person."
+  },
+  {
+   "start": 192.1,
+   "speaker": "Austin Chen",
+   "text": "For many things, I would start by trying to do it, and then maybe talk to a person. This is a little bit tricky because I'm trying to give advice for something that I haven't had to do myself. My own way of getting good at building websites is that I made a bunch of websites, and that's typically the way that people get good at things."
+  },
+  {
+   "start": 210,
+   "speaker": "Austin Chen",
+   "text": "But for you, Katja, I think it's pretty reasonable to try to make a website and then send it to me and say, \"Austin, can you tell me what you would do differently?\" And I would send you some stuff about it."
+  },
+  {
+   "start": 218.3,
+   "speaker": "Katja Grace",
+   "text": "Yeah, cool. I'm also interested in how well I should expect to be able to do before I come to you. Your JustWrite website that I was just looking at..."
+  },
+  {
+   "start": 228.2,
+   "speaker": "Austin Chen",
+   "text": "I'm sorry."
+  },
+  {
+   "start": 229,
+   "speaker": "David",
+   "text": "Oh, should I actually be here?"
+  },
+  {
+   "start": 234.6,
+   "speaker": "Austin Chen",
+   "text": "I don't."
+  },
+  {
+   "start": 237.2,
+   "speaker": "Katja Grace",
+   "text": "Are you interested in the conversation? Do you want to be talking about, I guess it sounded like potentially we would also talk about some things like..."
+  },
+  {
+   "start": 247.7,
+   "speaker": "Austin Chen",
+   "text": "Movement building-ish, for pause and stop stuff."
+  },
+  {
+   "start": 251.4,
+   "speaker": "Katja Grace",
+   "text": "Yeah, some sort of disagreement between you two, and also something about AI personhood and rights. If we're going to have an argument about that, I feel like that would be..."
+  },
+  {
+   "start": 267.1,
+   "speaker": "David",
+   "text": "Yeah, I'm definitely most interested in the movement building stuff. I guess this is actually a podcast. I'm like, \"Hi people, I'm David. I just ran into these guys in the hall. I'm here as a last introduction.\""
+  },
+  {
+   "start": 278.7,
+   "speaker": "Austin Chen",
+   "text": "Very, very chill casual podcast, where, you know, it's going on to LessWrong, but..."
+  },
+  {
+   "start": 283.5,
+   "speaker": "David",
+   "text": "Yeah, yeah."
+  },
+  {
+   "start": 286.2,
+   "speaker": "Austin Chen",
+   "text": "So I'm happy to do a bit of the movement building stuff, and then maybe, David, save yourself some time. The reason I was really drawn to your blog post is that what I think of as movement building is built up of these affordances. Maybe you see that too. The affordances you started with in your essay were running events and writing essays, I think."
+  },
+  {
+   "start": 312.9,
+   "speaker": "Katja Grace",
+   "text": "Writing blog posts."
+  },
+  {
+   "start": 313.8,
+   "speaker": "Austin Chen",
+   "text": "Writing blog posts, specifically."
+  },
+  {
+   "start": 314.7,
+   "speaker": "Katja Grace",
+   "text": "I can also write essays if I think of them as a blog post."
+  },
+  {
+   "start": 318.4,
+   "speaker": "Austin Chen",
+   "text": "Yeah. When I think about how Manifests happen, a lot of it is hiring a person, a lot of it is building a website, and a lot of it is having enough background context, like who's in the space, to know who to reach out to. And then it's the cold and warm reach-out stuff. So those are the affordances I listed."
+  },
+  {
+   "start": 344.2,
+   "speaker": "Austin Chen",
+   "text": "Maybe you might enjoy getting strong ground to be able to build this movement, right? And then, have you heard about Firebell? I assume you must have heard a lot. So it's a Firebell."
+  },
+  {
+   "start": 353.7,
+   "speaker": "Katja Grace",
+   "text": "We have a lot of physical bells in the house."
+  },
+  {
+   "start": 356.7,
+   "speaker": "Austin Chen",
+   "text": "We should buy one of those in the podcast right now."
+  },
+  {
+   "start": 359.2,
+   "speaker": "Katja Grace",
+   "text": "I have some in my office."
+  },
+  {
+   "start": 360.9,
+   "speaker": "Austin Chen",
+   "text": "Do you want to grab it?"
+  },
+  {
+   "start": 365.3,
+   "speaker": "Austin Chen",
+   "text": "Do you think of Evitable as a movement building org, or what do you think?"
+  },
+  {
+   "start": 373.4,
+   "speaker": "David",
+   "text": "Yeah, it's comms and movement building."
+  },
+  {
+   "start": 374.6,
+   "speaker": "Austin Chen",
+   "text": "Comms and movement building. So those are already separate-ish. And do you think of it as movement building or community building? Actually, it's kind of interesting."
+  },
+  {
+   "start": 384.2,
+   "speaker": "David",
+   "text": "I don't know what you mean by community building. The way I think about it is that we want people to be activated and organized, resisting AI and calling for an immediate and definite international moratorium on frontier AI development. That's the thing we're trying to get."
+  },
+  {
+   "start": 398.5,
+   "speaker": "David",
+   "text": "There are a few steps to this. You have to make people aware, but once they're aware, they have to not just know that people talk about this, but actually understand the issue and care about it. Then they have to be activated, and then they have to be organized. We're working on every step of that pipeline and trying to focus our efforts wherever we can make the most difference."
+  },
+  {
+   "start": 425,
+   "speaker": "David",
+   "text": "I think you get a little bit for free at each of these steps. When somebody becomes aware, there's maybe a 1 or 10% chance that they're actually going to understand and care, or take the time to do that. But it's also quite bad, potentially, if a bunch of people become aware without doing anything, because then you end up in a kind of learned helplessness scenario. Something like nuclear annihilation is always in the background, but very few people spend time actually thinking or doing things about it. So we have to push people through this pipeline all the way to doing stuff."
+  },
+  {
+   "start": 447.6,
+   "speaker": "Austin Chen",
+   "text": "Yeah, that's interesting. On one level, it's a reasonable view: aware, activate, and what's the last one?"
+  },
+  {
+   "start": 459.5,
+   "speaker": "David",
+   "text": "Aware, understand and care, activate, organize."
+  },
+  {
+   "start": 461.3,
+   "speaker": "Austin Chen",
+   "text": "Yeah. Maybe in your head there's a funnel diagram where you have people in here and try to move them along the steps a little bit. I think that's both a reasonable prior and also not really the way I think about community building. Maybe community building is a very narrow, specific thing, which is much more around a small set of people who know each other and like each other."
+  },
+  {
+   "start": 482.2,
+   "speaker": "Austin Chen",
+   "text": "And you might think the end of that funnel is important: you want the high-context people who are talking to each other a lot to be community built. But maybe one of my strong disagreements, for example, with how CEA is doing EA building overall is that it's very much field building and not very much community building."
+  },
+  {
+   "start": 499.9,
+   "speaker": "Austin Chen",
+   "text": "Which is to say that the people aren't friends at the end of it. They don't naturally end up in a place where they're, yeah. There is community building stuff that happens, but it's much more grassroots, and maybe that's part of how it's supposed to happen. But I also think that, for example, if CEA is trying to build EA better, they should do a lot more of, like, having people have dinners at each other's houses. Anyways, that's why I'm excited for Firebell on that."
+  },
+  {
+   "start": 523.1,
+   "speaker": "David",
+   "text": "There are different visions of the EA movement that people have had in the past. One is much more of a social movement, or even a religion, or a thing where we're trying to provide meaning and community in people's lives. And I think there's a version where it's just an ideology: if you agree with these principles, you're an EA. And then there's another where it's more of a professional thing, where you want to be in an EA org and just do EA work."
+  },
+  {
+   "start": 544.2,
+   "speaker": "Austin Chen",
+   "text": "Yeah, and now I think the professional thing has kind of taken off because, well, a lot of money, a lot of orgs, you can just be a professional EA. But I really liked the, I don't know, I wasn't around for the first wave of the soft vibes EA thing. I imagine maybe you were."
+  },
+  {
+   "start": 558.2,
+   "speaker": "Katja Grace",
+   "text": "Yeah, I was there at the start. I was thinking that the thing you were describing seems like maybe more what it was like at the start, where we kind of expected that if you went to a city, it would make sense for you to stay on people's surfaces."
+  },
+  {
+   "start": 573,
+   "speaker": "David",
+   "text": "Yeah, I only moved to the Bay a year ago, so I've been watching it more from afar, and at some point I felt like I didn't actually understand what the community was, at least in the Bay."
+  },
+  {
+   "start": 586,
+   "speaker": "Austin Chen",
+   "text": "Or even now."
+  },
+  {
+   "start": 587.3,
+   "speaker": "David",
+   "text": "Maybe even now. It genuinely started to feel weird to identify with a community that I felt like I didn't actually understand, culturally and for the people in that community."
+  },
+  {
+   "start": 602.2,
+   "speaker": "Katja Grace",
+   "text": "I feel like it's big enough that no one's going to understand what it's like in general."
+  },
+  {
+   "start": 606.9,
+   "speaker": "David",
+   "text": "It's different in different places too. The culture in different social groups can be very different."
+  },
+  {
+   "start": 611.1,
+   "speaker": "Austin Chen",
+   "text": "Absolutely. Anyways, the things that I'm most skilled at, or feel comfortable sharing advice on, are more about what it feels like to build a community versus build a field."
+  },
+  {
+   "start": 626.3,
+   "speaker": "Austin Chen",
+   "text": "And I sometimes argue that you should start from the community building side, and then you can think about the field side once you have the community side done, or better understood. Because there's a lot of power in small but very tight-knit groups of people. This is almost classic startup advice. When Paul Graham talks about startups, he says you should get a few people to care a lot about your thing, as opposed to a lot of people thinking, \"Oh yeah, this kind of makes sense.\""
+  },
+  {
+   "start": 647.7,
+   "speaker": "Austin Chen",
+   "text": "And this is why I'm relatively bearish on comms, maybe compared to you. You can make a bunch of videos that get people a little bit aware of AI safety, but what matters a lot more is that five people in the world are hanging out once a week in DC to talk to each other about what they should do, and actually do stuff. Maybe that's the important thing. I want to hear the bells."
+  },
+  {
+   "start": 673.5,
+   "speaker": "David",
+   "text": "This one's great, that one's kind of awful."
+  },
+  {
+   "start": 677.3,
+   "speaker": "Katja Grace",
+   "text": "Neither of these are the best bells. I actually took the best one home again. I have maybe 50 bells that I got to try out. And some of them are much bigger or smaller, so they make very different noises."
+  },
+  {
+   "start": 692,
+   "speaker": "Austin Chen",
+   "text": "Yeah, for sure. So again, the idea here is that each day, at 8 o'clock maybe, you want to ring them in a public place or"
+  },
+  {
+   "start": 702.7,
+   "speaker": "Katja Grace",
+   "text": "That was one idea I had. Or similar to during COVID, when people leaned out of their houses and made some sort of noise in support of the nurses."
+  },
+  {
+   "start": 715.4,
+   "speaker": "Austin Chen",
+   "text": "Is this like the BLM thing?"
+  },
+  {
+   "start": 718.2,
+   "speaker": "Katja Grace",
+   "text": "No, it was to do with the nurses, supporting the frontline workers. I think they did that in quite a few different cities, and I like various things about that. But I think there are a bunch of different ways that you might grow such a thing or do such a thing. I'm also excited for dinners."
+  },
+  {
+   "start": 740.5,
+   "speaker": "Austin Chen",
+   "text": "Yeah. I think dinners are really, really important, and I'm biased again. I've run this talk groups thing for a while, and I've seen it grow and spread. A hundred-million-dollar startup has had its co-founders meet at things like Taco Tuesday. So I feel like dinner's good."
+  },
+  {
+   "start": 761.8,
+   "speaker": "Katja Grace",
+   "text": "You say it's spread. Are there other Taco Tuesdays now?"
+  },
+  {
+   "start": 766.7,
+   "speaker": "Austin Chen",
+   "text": "Not super well. I haven't tried super hard to make it a thing. I can see what I would do. I would try to organize more, have people commit to doing it in different cities, or have a rotation of houses. But my day job is already kind of field building, community building. I don't know if I want my side job to be that."
+  },
+  {
+   "start": 788.6,
+   "speaker": "Austin Chen",
+   "text": "But yeah, okay. I haven't heard your sense of Firebell, David. I've read lots of Katja's talks about Firebell."
+  },
+  {
+   "start": 800.3,
+   "speaker": "David",
+   "text": "Yeah. I think it's an interesting idea. I think it's got some memetic potential, and I think it's hard to come up with good calls to action beyond the obvious ones. One of the things that makes movements successful and grow is when they have some distinctive viral action that people can take to indicate their support for the movement, and..."
+  },
+  {
+   "start": 830.9,
+   "speaker": "Austin Chen",
+   "text": "Do you have an example in mind?"
+  },
+  {
+   "start": 832.9,
+   "speaker": "David",
+   "text": "Oh gosh, I really should. The main one that always comes to mind here is the ice bucket challenge, which isn't a movement, but..."
+  },
+  {
+   "start": 843.8,
+   "speaker": "Austin Chen",
+   "text": "I think people remember that one because it's flashy and easy to take, but in fact there is no broad-based ALS movement that's persisted to this day, so you might really succeed. Um."
+  },
+  {
+   "start": 853.2,
+   "speaker": "David",
+   "text": "I mean, it succeeded in getting very big..."
+  },
+  {
+   "start": 855,
+   "speaker": "Austin Chen",
+   "text": "They raised..."
+  },
+  {
+   "start": 856.3,
+   "speaker": "Austin Chen",
+   "text": "We remember it now."
+  },
+  {
+   "start": 857.7,
+   "speaker": "David",
+   "text": "I think there are a bunch of different steps to success in the biggest sense. In civil rights, you had lunch counter sit-ins and some of these other kinds of things, and I guess Occupy had occupying."
+  },
+  {
+   "start": 874.8,
+   "speaker": "Austin Chen",
+   "text": "Arguably, did they succeed at their goals? Hard to say."
+  },
+  {
+   "start": 878.6,
+   "speaker": "David",
+   "text": "No, I think they had some success. I think they were definitely net positive towards their goals, but they certainly fell very short of them. I think that's typical in movements: they don't succeed all the way. I think it's very hard and very rare that they do."
+  },
+  {
+   "start": 895.4,
+   "speaker": "Austin Chen",
+   "text": "One example that you didn't cite, but that's top of mind for me, is the Giving What We Can pledge. It's both a significant step, a thing you're committing to, and more recently they've been trying this diamond, where they put it on your profile that you are a pledger."
+  },
+  {
+   "start": 914.2,
+   "speaker": "Austin Chen",
+   "text": "I have mixed feelings about it. From the perspective of somebody who moderates internet forums, it's a little annoying to have a weird emoji thing because it's distracting. But maybe that's also part of Firebell: it's going to be a bit distracting and draw some attention, right? For what it's worth, I don't think the diamond has succeeded that well. I don't think it's converted a lot of people, but maybe it makes people prouder."
+  },
+  {
+   "start": 941.2,
+   "speaker": "David",
+   "text": "So the big disagreement I have with Firebell is that I think this would have been a great thing a year ago, but things are moving so fast that awareness is now less important. I think we actually need a clear policy ask, which is to stop building more powerful AI: an immediate, indefinite international moratorium on frontier AI development. We need people to be taking action towards that."
+  },
+  {
+   "start": 970.6,
+   "speaker": "Austin Chen",
+   "text": "I see."
+  },
+  {
+   "start": 971.2,
+   "speaker": "David",
+   "text": "And I think Katja is still more enthusiastic. The vision of Firebell at the moment is more like just raising awareness of the issue without..."
+  },
+  {
+   "start": 979.1,
+   "speaker": "Katja Grace",
+   "text": "I agree that this is a tricky question. I expect to do better toward that goal by having a thing that you join if you agree that it's super dangerous, where people are affirming that to each other and trying to get other people to agree to that. Then you have a large collection of people who are interacting socially with other people who support that, and obviously they're going to do something about it. There are obvious things to do, or, what are you doing once you're hanging out with people who are like, \"Wow, this is a really urgent problem we need to do something about\"?"
+  },
+  {
+   "start": 1017.7,
+   "speaker": "David",
+   "text": "Yeah, maybe. I think it is harder to get people to do things, and to do productive things. Even within AI safety, you'd probably agree that a lot of people are not doing the most productive things. And I think a lot of people historically have lacked a clear theory for how we actually reduce the risk to an acceptable level. I think the only way to do that is to stop building it."
+  },
+  {
+   "start": 1045,
+   "speaker": "David",
+   "text": "And it's not obvious that that's possible. For a lot of people it seems impossible. This is the main reaction I've gotten, inside AI safety and outside it, for a long, long time that I've been saying we need to stop it. So I think it's really important to educate people that that is achievable and direct them towards it. I'm really worried right now that we have all this energy,"
+  },
+  {
+   "start": 1063.3,
+   "speaker": "David",
+   "text": "and a lot of people now already do seem to understand and care. We just had the midterms and it was a big issue there. But this energy is going to get misdirected towards weak-sauce policy solutions that are inadequate, and then we'll still lose. So I guess it's just pretty hard to move people to the next stage at every step. But I think this is still something that could be a really good starting point, potentially."
+  },
+  {
+   "start": 1090,
+   "speaker": "David",
+   "text": "And this creation of common knowledge is something I think is really important, and it's different from the other things I mentioned. This is a way of doing that. Because I think AI safety, or existential risk, let's say, has been a common knowledge issue the whole time I've been in the field. People are scared to talk about it, even if they're worried about it, because it was taboo, or it sounds out there."
+  },
+  {
+   "start": 1111.9,
+   "speaker": "Austin Chen",
+   "text": "One exercise, incidentally, since you mentioned common knowledge building as an important thing: Scott Alexander recently released a grantmaker survey. He has a bunch of categories of things, like the CAIS letter and a bunch of backhander papers, things like that. And then he asks you: assume Plan A, everything I want out of Plan A, costs a million points. How many points are all these other things that we've historically done, and might do in the future, worth? So, sorry, I-"
+  },
+  {
+   "start": 1140.9,
+   "speaker": "David",
+   "text": "So Plan A, like the AI Futures Project?"
+  },
+  {
+   "start": 1142.5,
+   "speaker": "Austin Chen",
+   "text": "Yeah, the AI Futures Project's Plan A. Let's say that's worth a million points because it's"
+  },
+  {
+   "start": 1145.9,
+   "speaker": "David",
+   "text": "Okay, like if it happened."
+  },
+  {
+   "start": 1146.9,
+   "speaker": "Austin Chen",
+   "text": "If it happened, yeah, it would be worth a million points. It's a reduction in p(doom). He says maybe that's like 20% absolute p(doom) reduction, maybe. Anyways, on that baseline, you allocate points to a bunch of different things to see how good they were. I encourage you to try that exercise. It's something that I have done, Caroline has done, and we're comparing them. It's fun."
+  },
+  {
+   "start": 1164.2,
+   "speaker": "David",
+   "text": "Are the results of this going to be public or published at some point?"
+  },
+  {
+   "start": 1168.6,
+   "speaker": "Austin Chen",
+   "text": "I don't know. I think Scott's attitude is, anyone can submit, and if he gets submissions from interesting people, he might ask to publish those. By default, he'll just feed those into his auto grantor. He's building an AI-powered AI safety grantmaker, which I'm also very excited about, and think is good. But that's kind of fun. And obviously you can publish your own too, like say, \"This is what I think was really good.\""
+  },
+  {
+   "start": 1190.5,
+   "speaker": "David",
+   "text": "Because I've been really disappointed in how difficult it's been to raise money for Evitable within this community. I think things are changing, but a year ago people were really not interested in the basic mission. And I think people do think that the CAIS statement was quite good. And I think people don't know that it was my idea."
+  },
+  {
+   "start": 1210.9,
+   "speaker": "Austin Chen",
+   "text": "Oh, well, in fact, I put a lot of points on the CAIS statement. Out of a million points, I think I put like 25,000, and that's a good fraction, 1/40th, if I'm doing that right. I'd want that."
+  },
+  {
+   "start": 1228.7,
+   "speaker": "Austin Chen",
+   "text": "Good job. Maybe I would give you impact credit points that you can sell for money or for donation. Very cool. I would also be interested, incidentally, in an impact credit split, because obviously I assume CAIS gets some amount of the credit."
+  },
+  {
+   "start": 1243,
+   "speaker": "David",
+   "text": "Oh, they get a lot of the credit. And this is part of the reason I wasn't eager to claim a lot of credit for it historically. I was like, we should have this one-sentence statement and get a bunch of people to sign it, and now is the right time. Cool. And I wrote to like 30 people I knew, and then CAIS basically said, \"Yeah, we're gonna do it.\" Then I did some outreach to people, like, \"Would you sign this?\" Because it was really unclear at that time"
+  },
+  {
+   "start": 1264.6,
+   "speaker": "David",
+   "text": "whether people who were kind of on the fence were willing to come out of the closet as caring about this. But CAIS did the vast majority of the actual execution."
+  },
+  {
+   "start": 1271.3,
+   "speaker": "Austin Chen",
+   "text": "Sure, sure. But I think typically, even in a startup role, you would maybe get 1% or something like that. Or you can negotiate with CAIS that you have a higher fraction of the impact credit, but yeah."
+  },
+  {
+   "start": 1282.2,
+   "speaker": "David",
+   "text": "I want a higher fraction."
+  },
+  {
+   "start": 1285.1,
+   "speaker": "Austin Chen",
+   "text": "That's cool to know. Sorry, when you say Evitable has had trouble fundraising, would you be willing to say any numbers on the podcast? Like how much you've raised, how much you're looking to raise?"
+  },
+  {
+   "start": 1295.8,
+   "speaker": "David",
+   "text": "Yeah, I think it's almost like the sky's the limit in some sense. I have so many different ideas that I'd love to execute, and historically hiring has also been a challenge, so I've been more talent bottlenecked. But we've got... I don't know if I want to... how much can I say here? We've got less than a year of runway, and we have five employees, and I want to grow really fast, and"
+  },
+  {
+   "start": 1324.6,
+   "speaker": "Austin Chen",
+   "text": "Okay, you can ballpark something."
+  },
+  {
+   "start": 1328.5,
+   "speaker": "David",
+   "text": "A lot of it has been just from individuals. The only institutional funding that we've got so far is FLI. And also, many individual funders are deferring to institutions, and many institutions are saying that they don't want to fund anything public facing. I think that is changing, but this was the default reaction I got from people in this community a year ago, and it's crazy, because they were like, \"It's not going to be an issue in the midterms.\" I was like, \"I think it will be.\" And I feel like I've been vindicated on a bunch of these points at this point."
+  },
+  {
+   "start": 1361.2,
+   "speaker": "Austin Chen",
+   "text": "That's interesting to know. I share the pain of Mox, for example, when we were fundraising. I talked to a bunch of funds, and they said, \"Go talk to CG.\" Well, I don't agree with CG, but we did go to CG, and they take a while, and then they miss the deadlines, and then finally they're like, \"Oh, we're not gonna fund you.\" And in this time we're like, what were we doing? We just wasted all of our time. So anyways, we're very grateful to Longview Commons. I don't know if you've applied for Evitable to Longview Commons."
+  },
+  {
+   "start": 1382.8,
+   "speaker": "David",
+   "text": "Yeah, we did."
+  },
+  {
+   "start": 1383.9,
+   "speaker": "Austin Chen",
+   "text": "Yeah, so that's"
+  },
+  {
+   "start": 1385.4,
+   "speaker": "David",
+   "text": "Actually, we got some money from them too in the recent round."
+  },
+  {
+   "start": 1387.8,
+   "speaker": "Austin Chen",
+   "text": "Congratulations."
+  },
+  {
+   "start": 1388.5,
+   "speaker": "David",
+   "text": "Not as much as I'd like, but"
+  },
+  {
+   "start": 1389.5,
+   "speaker": "Austin Chen",
+   "text": "Yeah, of course. You feel like you could spend infinite money, approximately. But, cool, just good to know. I will think more. Again, off podcast we suggested there should be a mass movement, or maybe specifically a stop-pause fund. Seems kind of reasonable. You can run it."
+  },
+  {
+   "start": 1409.3,
+   "speaker": "David",
+   "text": "Yeah, this was Katja's idea originally, I think. I think there's a bunch of different things to be done in this space. One, do you want to talk about this one first?"
+  },
+  {
+   "start": 1416.2,
+   "speaker": "Austin Chen",
+   "text": "No."
+  },
+  {
+   "start": 1416.6,
+   "speaker": "David",
+   "text": "Okay, so one thing is, I think there are special unique challenges that come with doing this kind of work, and I think a lot of people in AI safety rightfully just don't feel like they are equipped to do that, and it's a big investment. If you're gonna start spending 1% of your effort or your budget or something on this, and it's gonna take an extra 20% of your time, it's not clear it feels worth it."
+  },
+  {
+   "start": 1437.5,
+   "speaker": "Katja Grace",
+   "text": "As a particular, if you want to"
+  },
+  {
+   "start": 1439,
+   "speaker": "Austin Chen",
+   "text": "What is 1%?"
+  },
+  {
+   "start": 1440.8,
+   "speaker": "Katja Grace",
+   "text": "If you're doing public facing things, there's more concern about downside risk or something. So you want to do more checking of the thing. So if you're an individual or"
+  },
+  {
+   "start": 1450.1,
+   "speaker": "David",
+   "text": "And you want to know how to do that as well. I think people don't feel like they know how."
+  },
+  {
+   "start": 1454.5,
+   "speaker": "Austin Chen",
+   "text": "So when you say people, you think grantor."
+  },
+  {
+   "start": 1456.6,
+   "speaker": "David",
+   "text": "Yeah, funders, but it's not just funders. At the beginning of this year, I had some projects run through MATS that were touching on politically sensitive things. So there's an issue tracker, and opinion polling and focus groups. And unfortunately, it ended up being a really bad fit for MATS, because they were nervous about these things. They were like, \"We're used to doing research. This is sort of like research, but it's not the kind of research we're used to.\""
+  },
+  {
+   "start": 1487.4,
+   "speaker": "David",
+   "text": "And so it ended up being really hard to actually do those projects at MATS. MATS is a big organization, and they don't have people whose job it is to check whether a public facing product that is not a paper is something that's going to be okay for them to put out. So I have a lot of sympathy for their position here, and I think we didn't evaluate this enough in advance and put them in a tight spot."
+  },
+  {
+   "start": 1512.6,
+   "speaker": "David",
+   "text": "But most of the safety community historically has been super focused on technical research, and so all of the feeder programs are just all in that mode."
+  },
+  {
+   "start": 1522.4,
+   "speaker": "David",
+   "text": "To shift it. I think a bunch of people now realize that politics is going so much better, technology is going so much worse, and we need this big realignment. But it's not happening, because at this point there are big institutions, and they actually suffer from the typical issues of institutional failure, I would say."
+  },
+  {
+   "start": 1537.8,
+   "speaker": "Austin Chen",
+   "text": "So maybe I was pretty excited for the Frame Fellowship, and maybe the way that you instigated it, I kind of instigated in some sense, an idea that started in my head a little at some point. Me and Aaron Silverbook, we were like, oh, we want to do something, and maybe..."
+  },
+  {
+   "start": 1552.9,
+   "speaker": "David",
+   "text": "Yeah, I think it's super cool that that exists."
+  },
+  {
+   "start": 1554.4,
+   "speaker": "Austin Chen",
+   "text": "Thank you, thank you. Akshay is the person who did all this stuff. He gets the lion's share of the credit. And I think today there is actually a Frame Fellowship thing going on at Lighthaven."
+  },
+  {
+   "start": 1565,
+   "speaker": "David",
+   "text": "Yeah, I think we'll be there."
+  },
+  {
+   "start": 1566.8,
+   "speaker": "Austin Chen",
+   "text": "So anyways, I have some excitement for building up alternate institutions that are helping with things like comms, for Frame Fellowship. I also recently finished Surplus, which is more like a YC for EA and ACC startups. That's a different kind of track that I think is also underexplored. It's \"build good software,\" which seems kind of good. We should do that. But MATS mostly doesn't support it. They do research, like I said."
+  },
+  {
+   "start": 1600.8,
+   "speaker": "Austin Chen",
+   "text": "I think the fellowship model from MATS makes sense when, to do good research, you need some amount of context passing from a very knowledgeable, hard-to-translate senior researcher. This is the standard academic model too, right? And you might say it's evolutionarily successful, so maybe it's a good thing to do if you're doing research. Then maybe the question is, we shouldn't just copy-paste \"okay, just fellowships for comms.\" Rather, what has produced the best comms hits?"
+  },
+  {
+   "start": 1641.6,
+   "speaker": "Austin Chen",
+   "text": "I don't really know what produced Scott Alexander. I don't know who the famous video documentary people are, but how did they happen? Do you need to incubate bohemian art lofts so people can hang out and chat? I don't really know. That's an interesting point. I think I maybe mentioned it before, but with Frame Fellowship, a thing I'm actually highly uncertain about is whether fellowships are the right fit for video creation."
+  },
+  {
+   "start": 1666.9,
+   "speaker": "Austin Chen",
+   "text": "Because you might say that video is a pretty good tournament on its own. Platforms like YouTube and TikTok are already quite good at surfacing and finding people, as judged by view count and things like that. So maybe you should be doing prizes, or just watching videos, picking out the people, and giving them money, but not pulling them together for a fellowship."
+  },
+  {
+   "start": 1690.2,
+   "speaker": "David",
+   "text": "Yeah, I thought she was keen on prizes."
+  },
+  {
+   "start": 1692,
+   "speaker": "Katja Grace",
+   "text": "I was, and I still am, which we talked about a little bit. But I feel like an important thing about a fellowship is probably also that we're structuring the person's life in a way, and it's also the thing they can point to when people ask, what are you doing?"
+  },
+  {
+   "start": 1704.7,
+   "speaker": "Austin Chen",
+   "text": "No, I agree. And also..."
+  },
+  {
+   "start": 1707.1,
+   "speaker": "Katja Grace",
+   "text": "Officialness or thingness."
+  },
+  {
+   "start": 1708.7,
+   "speaker": "Austin Chen",
+   "text": "And cohort. Learning from the cohort is also a big thing, in addition to learning from the mentor. So these are all dimensions that go into it."
+  },
+  {
+   "start": 1714.9,
+   "speaker": "David",
+   "text": "It's different in a way as well. There's knowing how to do good comms in general, and then there's knowing what's important to communicate, what's true, and how to communicate that. And I think there are a lot of people who already know how to do good comms. Some of the most successful things out there in the world, I think, have been more like creator briefings, where you have a bunch of people who are making videos, and you say:"
+  },
+  {
+   "start": 1742.6,
+   "speaker": "David",
+   "text": "\"Hey, here's an issue that is important and interesting. Let's talk about that, and then you can go off and make videos.\""
+  },
+  {
+   "start": 1749.9,
+   "speaker": "Katja Grace",
+   "text": "Interesting. As in that has created good things in AI safety?"
+  },
+  {
+   "start": 1755,
+   "speaker": "David",
+   "text": "That's my sense. I guess I'm not tracking this stuff super closely, but I'm just putting that out there as another model that seems like it might make sense. And that's compatible with a fellowship, but it's not one where you'd necessarily have one AI safety person as your mentor."
+  },
+  {
+   "start": 1768.6,
+   "speaker": "Austin Chen",
+   "text": "When you say comms, do you mostly mean video, or what do you mean?"
+  },
+  {
+   "start": 1772.1,
+   "speaker": "David",
+   "text": "I mean everything: social media, writing, whatever. For Evitable, I think a lot about advertising. It's crazy to me that we haven't run a Super Bowl ad about AI safety yet. The AI companies beat us to it. I was telling people we should do this years ago. I think we should have billboards all across the country."
+  },
+  {
+   "start": 1793.7,
+   "speaker": "Austin Chen",
+   "text": "They did finally buy the \"If Anyone Builds It\" billboard in San Francisco, and we can do more. They're not that expensive."
+  },
+  {
+   "start": 1800.5,
+   "speaker": "David",
+   "text": "So, everywhere in middle America there are these pro-life billboards, \"life begins at conception.\" I need to double-check this, but when I asked AI about it, it said it's roughly 10 million dollars a year. And I was like, that's crazy. We could be spending that kind of money and just put the CAIS statement on billboards across America. They're everywhere."
+  },
+  {
+   "start": 1824.2,
+   "speaker": "Austin Chen",
+   "text": "I was very excited because, have you been to Mox before? Mox is just off the highway, so you see it right off the highway all the time. We could cover the whole building with a big ad for AI safety or something. Anyways, thing to think about."
+  },
+  {
+   "start": 1850.8,
+   "speaker": "Austin Chen",
+   "text": "Cool. Any other thoughts on..."
+  },
+  {
+   "start": 1854.2,
+   "speaker": "David",
+   "text": "I was going to say something more about the funding ecosystem. I think there's a common knowledge problem of how much people are deferring to these institutional funders, and how much that is leading to a lack of funding diversity. And then I think there's also a thing where a lot of people who work at AI companies have, or are going to have, a bunch of money, and don't want to spend any time thinking about what to do with that money. That is really bad. They should spend time on it, or they should draw straws and say, \"The 12 of us all agree, at least one of us should spend at least half an hour a week thinking about this.\""
+  },
+  {
+   "start": 1891.8,
+   "speaker": "Austin Chen",
+   "text": "Like donor lottery proposals in the EA ecosystem. I was recently coming up with some ideas for what kinds of funds might be good for AI safety, and one was actually a donor lottery. It was one of the lesser ones. Another one I kind of like is indexing, incidentally, so maybe..."
+  },
+  {
+   "start": 1909.4,
+   "speaker": "Katja Grace",
+   "text": "How's that work?"
+  },
+  {
+   "start": 1910.6,
+   "speaker": "Austin Chen",
+   "text": "An index fund in society buys in proportion to the market cap of those companies. So an index fund for AI safety could just ask: how much money have CG plus other institutional funders already given them? Again, you might not like this, because it's kind of doubling down. But another way to think about it is as a universalized match. For any set of people who give funding, the Anthropic billions of dollars will just go..."
+  },
+  {
+   "start": 1937,
+   "speaker": "Katja Grace",
+   "text": "You can also do some version of this that was more like, as you mentioned earlier, this assessment of assigning points to different things."
+  },
+  {
+   "start": 1945.7,
+   "speaker": "Austin Chen",
+   "text": "Yes, I think that would be ideal. I'm very excited for Scott Alexander's work on getting people to say what was good, and then sticking it into an AI and having the AI tell us, \"Okay, now this is what you should fund based on these people.\""
+  },
+  {
+   "start": 1958.5,
+   "speaker": "David",
+   "text": "The other thing you could do is have a sort of temperature parameter, where you say, \"If I turn this knob, it's going to be more and more equitable.\" It's just going to give the same amount to every project that's gotten any funding. Or you can go even further, and give more money to the ones that have gotten less funding, because I feel like that's how..."
+  },
+  {
+   "start": 1976.1,
+   "speaker": "Austin Chen",
+   "text": "Yeah. Another way to think about it is like index funds: small cap, medium cap, large cap. Investing in the companies that are still very, very small is a very reasonable thing to do. Maybe you think that on the margin you don't want to have strong opinions about which things are good, so you just want to give it all to the earliest ones."
+  },
+  {
+   "start": 1994.8,
+   "speaker": "Austin Chen",
+   "text": "Or it's also somewhere to create an early-stage seed fund, which is maybe what you might do. So there are some proposals that we're currently starting to think about, and maybe it will make sense to actually have them in place by the time the Anthropic wave hits in a month or something. It might not be all that."
+  },
+  {
+   "start": 2009.2,
+   "speaker": "David",
+   "text": "One other quick funding thing, since I've got to run. Great conversation."
+  },
+  {
+   "start": 2011.7,
+   "speaker": "David",
+   "text": "I know people have different opinions in this community about data centers, but there's a bunch of data center opposition groups looking for very small amounts of funding to fight legal battles against the local government, which is in fact doing a lot of shady and potentially illegal things in a lot of these cases. So whatever you think about the object-level thing, you might believe rule of law is important, and people should have resources to bring legal challenges against big powerful companies that are coming into their communities. If people are interested in that, they should talk to me."
+  },
+  {
+   "start": 2040.7,
+   "speaker": "Austin Chen",
+   "text": "I am quite confused about coalition building in general, like how much I want to work with people who ultimately share goals, but where maybe we disagree epistemically. But yeah, if people are excited about that, talk to David."
+  },
+  {
+   "start": 2052.9,
+   "speaker": "Austin Chen",
+   "text": "All right, thanks, David. Speaking of AI, this camera is an AI-enabled thing that swivels and tracks you. Set it up right."
+  },
+  {
+   "start": 2064.2,
+   "speaker": "Austin Chen",
+   "text": "Okay. So, back here. I don't know if you want to... So what's the, for you?"
+  },
+  {
+   "start": 2072.6,
+   "speaker": "Katja Grace",
+   "text": "What's that, sorry?"
+  },
+  {
+   "start": 2073.3,
+   "speaker": "Austin Chen",
+   "text": "Oh, what do you think about?"
+  },
+  {
+   "start": 2075,
+   "speaker": "Katja Grace",
+   "text": "I guess me finishing the website topic. Maybe a website that's like, \"Oh, this is a thing.\" Maybe I know how to do a bad version of that. But I'm interested in a kind of thing where there's a forum inside it, and you care about whether it's secure, or whether it's going to hold passwords, and that sort of thing. Would you ask the AI to do it the current way you would go about that, or?"
+  },
+  {
+   "start": 2104.3,
+   "speaker": "Austin Chen",
+   "text": "It is a way you could go about it. So you're in JustWrite, right? You've seen the internal forum. A pretty reasonable thing to do is to ask your AI to look at the source code for my JustWrite forum and implement all of that. Or you can just start by copying it, changing the name and whatever, and changing the fonts and the colors so it has its own brand identity. If you want to do that, that's great. It's almost there for a reason. I would love for people to steal it and build upon it."
+  },
+  {
+   "start": 2131.3,
+   "speaker": "Austin Chen",
+   "text": "So that's one way to do it. I think you can get pretty far, though, just by saying, \"Make sure to think about security,\" or \"Look up best practices on how to design the system to satisfy whatever your values are.\" I've built probably not quite a hundred websites at this point, but dozens of websites."
+  },
+  {
+   "start": 2160.6,
+   "speaker": "Austin Chen",
+   "text": "So I have some preferences on tech stack and things like that, and I kind of know which ones are well regarded in the community. BetterAuth, for example, is the authentication system I chose because I'm pretty sure the people working on it are pretty good, that kind of thing, right?"
+  },
+  {
+   "start": 2172.9,
+   "speaker": "Austin Chen",
+   "text": "But I don't know that much of it matters. Something like security, frankly, if you ever have a security problem, you have succeeded. It's a startup mental model: you have built something of enough value that people care about trying to breach it."
+  },
+  {
+   "start": 2189.8,
+   "speaker": "Austin Chen",
+   "text": "I would not worry about it right now. These are things that you can fix. Usually if there's a security problem, somebody well-meaning in the community will say, \"Hey, by the way, did you know your passwords are available?\" And then you can say, \"I'm sorry,\" and go talk to your Claude about how to fix it, and your Claude will fix it. So it's fine. Don't worry too much about it so far. Just do something."
+  },
+  {
+   "start": 2206.5,
+   "speaker": "Katja Grace",
+   "text": "I guess I feel like then I would want to be open about the fact that it's not great. But yeah."
+  },
+  {
+   "start": 2212,
+   "speaker": "Austin Chen",
+   "text": "Yeah, but also, it's again reasonable to talk to somebody like me, or somebody else who has built a lot of websites. But nowadays it's pretty hard to mess it up, because most of the time you're not in charge of storing people's passwords; you're delegating to Google or something like that. They sign in with Google. You're not even planning on processing payments early on, I assume. Maybe you'll get there, maybe you'll have membership fees, and then you'd choose Stripe, which will make sure the money doesn't get stolen fraudulently. So there's a lot of stuff where you can just pick the consensus best provider in the tech world, and they have spent lots and lots of human effort, and now AI effort, towards making sure this is resilient."
+  },
+  {
+   "start": 2253.5,
+   "speaker": "Katja Grace",
+   "text": "Yeah, very cool. Suppose I want to make a website sort of like JustWrite. Do you expect that to be pretty doable at this point, with very little background understanding?"
+  },
+  {
+   "start": 2266.2,
+   "speaker": "Austin Chen",
+   "text": "I'm kind of curious to find out, I guess. Maybe I'm doing the professor thing of forgetting how much knowledge I have about making websites. But I think it's pretty fast to try, pretty cheap to try, and pretty fast to iterate on. Let me know if it doesn't work for some reason. And maybe it's not this website, but if you make a few websites, you'll get a hang of it. That's true of making everything."
+  },
+  {
+   "start": 2291.8,
+   "speaker": "Katja Grace",
+   "text": "So in terms of trying it and seeing if it works, how long would you expect it to take me to try it? When should I be like, all right,"
+  },
+  {
+   "start": 2299.9,
+   "speaker": "Austin Chen",
+   "text": "30 minutes."
+  },
+  {
+   "start": 2301.4,
+   "speaker": "Katja Grace",
+   "text": "30 minutes."
+  },
+  {
+   "start": 2301.8,
+   "speaker": "Austin Chen",
+   "text": "30 to 60 minutes for making your first website, of trying to prompt Claude Code. And if you get stuck someplace, ask Claude for help, and then come talk to me."
+  },
+  {
+   "start": 2313.3,
+   "speaker": "Katja Grace",
+   "text": "All right, thank you. I know the time has passed."
+  },
+  {
+   "start": 2317.6,
+   "speaker": "Austin Chen",
+   "text": "Oh, sure. Let's talk about other affordances. I'm curious about those too."
+  },
+  {
+   "start": 2321,
+   "speaker": "Katja Grace",
+   "text": "How about memos?"
+  },
+  {
+   "start": 2325.1,
+   "speaker": "Austin Chen",
+   "text": "Memos. Okay, so my pitch on memos is that many of my projects that actually turned out to be anything, including Mox, including JustWrite, including the Frame Fellowship, which again is not really my project, but I wrote a memo on it before it turned out to be the thing it was, all started as a memo, specifically a Notion doc. And I will have many, many memos that have never turned into anything. I probably do have a hundred memos, maybe even more."
+  },
+  {
+   "start": 2350.7,
+   "speaker": "Austin Chen",
+   "text": "Most of these are: here's the title of the thing I want to do, and a one-line description of what it is. The structure changes from memo to memo, but it's usually something like: why should we do this? What are some bottlenecks to getting this thing done? And who should I talk to next? It's a bit of a living doc. I talk to people and update the memo and write more things in it. It's been most helpful to actually look at a few memos. For example, the one that turned into Mox was originally titled \"Constellation of SF.\""
+  },
+  {
+   "start": 2384.8,
+   "speaker": "Austin Chen",
+   "text": "That was the original framing of it, and it makes a lot of sense. I wrote that, and then I gave a talk about it, and I got some feedback from the world that people seemed kind of excited for this. So, cool. I wrote it more and made a few other versions of this memo, passed it around, and eventually decided, cool, I'm going to do this thing."
+  },
+  {
+   "start": 2401.1,
+   "speaker": "Austin Chen",
+   "text": "So that was Mox. With JustWrite, one nice thing about memos is that they feed into the website. You write a big memo, and then when you go to Claude to make a website, you give it the memo, and it understands not just the design, the colors, whatever you want to use, but also the deep meaning behind what you're trying to do. I'm a big believer that giving a ton of context to Claude when you ask it stuff is really good."
+  },
+  {
+   "start": 2424.2,
+   "speaker": "Austin Chen",
+   "text": "What else about memos? You can use Google Docs. I think that's probably very common in the community. I like Notion. Any questions? No."
+  },
+  {
+   "start": 2434.5,
+   "speaker": "Katja Grace",
+   "text": "Maybe at a high level, what do you think of a memo as? Its purpose is to be shown to other people, or I guess it might have various purposes. But suppose they've never heard of a memo, how do you think of it?"
+  },
+  {
+   "start": 2452.8,
+   "speaker": "Austin Chen",
+   "text": "It's trying to succinctly lay out the case for, and maybe also the case against, doing a thing, and also the path towards making the thing happen. It's trying to define what the thing is."
+  },
+  {
+   "start": 2465,
+   "speaker": "Katja Grace",
+   "text": "Yeah, it's a thingified version of an idea."
+  },
+  {
+   "start": 2469.1,
+   "speaker": "Austin Chen",
+   "text": "Yeah, with a lot of tactical things written down, but also strategic, big-picture things. These are project-based memos: you want to start some kind of project in the world. There are other kinds of memos, where you just opine about strategy for field building if you want. Sometimes I do that. But mostly when I think about memos, I think about the ones that somehow turn into something in the real world."
+  },
+  {
+   "start": 2469.1,
+   "speaker": "Austin Chen",
+   "text": "I don't think Manifest started as a memo. With Manifold, we wrote a doc that we applied for a grant with. Grant applications are also kind of this kind of memo, but in a very narrow way, and I'd encourage you to think more expansively. Yes, you need funding, but a lot more of the time you need buy-in from people and feedback on your ideas, and having a memo is a great way of doing that."
+  },
+  {
+   "start": 2515.9,
+   "speaker": "Katja Grace",
+   "text": "Thank you. What about pitching people?"
+  },
+  {
+   "start": 2521.5,
+   "speaker": "Austin Chen",
+   "text": "For example, the way Manifest kind of happened is that there was this guy named Saul Munn, who, maybe at this point... Saul's great, right? We had interacted a little bit through a different thing that I had done for Manifold. He was running his university's forecasting club. Then I had a call with Saul and was like, wow, this guy's kind of great. Hopefully I'll get to talk to him again in the future."
+  },
+  {
+   "start": 2547.8,
+   "speaker": "Austin Chen",
+   "text": "Later, I was thinking maybe we should do a prediction markets conference, because we have a good name for it, called Manifest, right? I was like, maybe I'll talk to Saul about working on it. So that was kind of pitching him on a thing, and also kind of hiring him for a thing, which is maybe the last category, right? And obviously when you're hiring someone, you're pitching them on the job, right?"
+  },
+  {
+   "start": 2564.7,
+   "speaker": "Austin Chen",
+   "text": "But pitching people on things isn't necessarily just hiring them for a thing. It's oftentimes building consensus for a thing. Then when I was actually pulling together Manifest, I had to pitch a bunch of people on showing up to this conference that doesn't yet exist and has never existed, for the very first time."
+  },
+  {
+   "start": 2583.6,
+   "speaker": "Austin Chen",
+   "text": "How I did that was I thought about who the most important people to get were, and mostly it was Scott Alexander. Maybe our top three in our head were Scott Alexander, Zvi Mowshowitz, and Robin Hanson. If we had some combination of those three coming, that's kind of a real thing. Other people will want to come talk to them, at least about prediction markets, even if they had never heard of Manifold."
+  },
+  {
+   "start": 2604.3,
+   "speaker": "Austin Chen",
+   "text": "So I'm like, okay, cool, and we floated the idea to them. They had all heard about me and the rest of the Manifold team because we had made Manifold, so that was some amount of foot-in-the-doorness. Beyond that, it was kind of like, okay, we're going to work around your schedule. I remember for the very first Manifest, we were like, \"Scott, just let us know which days you can make it.\" Then Scott let us know, and later he was like, \"Oh, actually I might not be able to make it, because I'm getting surgery,\" which turned out to be kidney donation."
+  },
+  {
+   "start": 2630.5,
+   "speaker": "Austin Chen",
+   "text": "Later he was actually able to make it, and we were all super happy, because we wanted to see him talk."
+  },
+  {
+   "start": 2637.3,
+   "speaker": "Austin Chen",
+   "text": "Anyway, the pitching that was really important there was: here's this new thing, it hasn't quite happened yet, but maybe you should think about committing, putting down your name to come. For Manifest, it's helpful because you have a downward incentive gradient, which is to say people like being invited to talks. It's kind of a prestigious, nice thing to do, so it's actually kind of a favor. That was the thing we leaned into. The other thing we leaned into for the pitching was: who else is giving a talk? Obviously, you want to mention people they would be excited to come and hang out with at the conference afterwards, you know?"
+  },
+  {
+   "start": 2673.2,
+   "speaker": "Austin Chen",
+   "text": "So that's some of what went into pitching the speakers. There's a related but different way that you pitch the sponsors, the people who are giving money to put their brand on the conference. But a lot of what makes a thing like Manifest happen is a lot of direct pitching, I guess."
+  },
+  {
+   "start": 2696.9,
+   "speaker": "Katja Grace",
+   "text": "What does that concretely look like? Or, I don't mean to cut off."
+  },
+  {
+   "start": 2699.7,
+   "speaker": "Austin Chen",
+   "text": "No, no, it's a good question. It looks like having a CRM. Have you heard this term before? It stands for contact relationship manager. It's a fancy way to say a spreadsheet, or maybe an Airtable or a Notion, if you're familiar with using those tools. But you want a big list of names."
+  },
+  {
+   "start": 2720.4,
+   "speaker": "Austin Chen",
+   "text": "And people's emails, and also who is on point for contacting, if you're working with multiple people, like you and David, for example. Then you want a status. You start with \"not yet reached out,\" then \"reached out,\" \"pinged,\" sometimes you ping a second time, then \"said yes\" or \"said no,\" like a dropdown in your spreadsheet or in your table, whatever."
+  },
+  {
+   "start": 2740.4,
+   "speaker": "Austin Chen",
+   "text": "That's basically it. And then maybe the last time you contacted them. You can get a little bit fancier. You can ask Claude to build it, obviously. But the really important thing is that you have this list of names of people you want to reach out to about your thing, and that helps you sit down and send 50 emails."
+  },
+  {
+   "start": 2755.6,
+   "speaker": "Katja Grace",
+   "text": "Right. Okay, but so you're doing it by email?"
+  },
+  {
+   "start": 2759.2,
+   "speaker": "Austin Chen",
+   "text": "Not always. Email is actually one of the worst channels you can possibly use. Any channel that is warmer than that, where they're more likely to actually respond, is great. Signal, great. Text, great. X, sometimes great. Substack messages used to be great, but sometimes it's better to post in their Substack comments, a response like, \"Hey, I really like your article, here's some\""
+  },
+  {
+   "start": 2780,
+   "speaker": "Austin Chen",
+   "text": "thoughtful proof of work, showing that you actually read the article, you like them, and you understand the person. And, \"Also, by the way, do you want to chat?\" That's great. Obviously you have limited time and bandwidth for reaching out to people, so you need a prior. One important thing in the CRM, in the sheet, is to mark people P1, P2, P3, to categorize a little bit which people you most need to reach."
+  },
+  {
+   "start": 2805.1,
+   "speaker": "Austin Chen",
+   "text": "But that's how you do a big outreach thing. You make a CRM and then you sit down and do it. It's sometimes helpful to sit down with other people to do it, because it's kind of an aversive task. So I sometimes like to schedule a time on the calendar with my colleagues and say, \"Okay, we're gonna sit down and send a bunch of emails.\""
+  },
+  {
+   "start": 2823.2,
+   "speaker": "Katja Grace",
+   "text": "Yeah. Even more concretely, when you email them, do you tell them one line about the thing and ask, \"Do you want to talk about this?\" Or do you say, \"Here's my memo\"? What's the actual bid you're making of them initially?"
+  },
+  {
+   "start": 2841.6,
+   "speaker": "Austin Chen",
+   "text": "It depends a lot. For Manifest, for a speaker, it's, \"Do you want to come speak?\" I can maybe show you some of the emails, but a typical email would be: \"Hi, I'm Austin, I run Manifold, this forecasting site.\" Early on, people hadn't heard of Manifest. \"We're running a prediction markets conference, it's going to be these people coming, and it'll also be a lot of fun and games. We'd love to have you as a speaker.\""
+  },
+  {
+   "start": 2870,
+   "speaker": "Austin Chen",
+   "text": "Many of these are, incidentally, not completely cold reach-outs. It's sometimes a mix. Some are, \"Oh, this person signed up for Manifest once,\" or maybe it's an active Manifold user, and that's a foot in the door. Sometimes I know they read somebody else who is planning on coming, and we can talk about that. So that goes into the email. And then for the speaker, again, the ask is, \"Would you like to come? And if so, would you like to give a talk?\""
+  },
+  {
+   "start": 2894.4,
+   "speaker": "Katja Grace",
+   "text": "I think that's usually the way we do it."
+  },
+  {
+   "start": 2896.1,
+   "speaker": "Austin Chen",
+   "text": "But it depends on what your use case is. Do you have a use case in mind, maybe?"
+  },
+  {
+   "start": 2899.8,
+   "speaker": "Katja Grace",
+   "text": "A particular use case I have in mind is contacting some relatively famous people who've expressed some interest in this sort of thing."
+  },
+  {
+   "start": 2914.2,
+   "speaker": "Austin Chen",
+   "text": "In Firebell, sorry."
+  },
+  {
+   "start": 2915.8,
+   "speaker": "Katja Grace",
+   "text": "Yeah, or sorry, they've expressed some interest in, they've been like, \"Oh my God, AI seems dangerous, we need to do something.\" And so I'd like to talk to them about whether they would be interested in Firebell."
+  },
+  {
+   "start": 2929.1,
+   "speaker": "Katja Grace",
+   "text": "I guess those cases are probably somewhat different in that I expect whoever reads their email is not going to be them first or something."
+  },
+  {
+   "start": 2934.8,
+   "speaker": "Austin Chen",
+   "text": "Oh, sure. It depends. If you're thinking of heads of state or something like that, then perhaps. But a really interesting note from maybe Sam Altman, or the startup literature in general, is that many of the most famous, high-up people in tech, at least, read their own emails. They're responding all the time, and almost famously, with Sam Altman, if you send an email, he might just reply to it with a single line. So I think it's worth a try."
+  },
+  {
+   "start": 2965.2,
+   "speaker": "Austin Chen",
+   "text": "Obviously, if you can get a warm intro, that helps. But anyway, what is the ask? In this situation, the ask might be something kind of open-ended, like, \"Do you have any thoughts?\" Sometimes they can reply very quickly. Or, \"Would you like to hop on a call?\" Usually I would try to have a meeting link set up"
+  },
+  {
+   "start": 2985.5,
+   "speaker": "Austin Chen",
+   "text": "so they can book a call with you if they want to chat more. I would probably also try to attach something they can click on to read more, but the email obviously should not require them to click on any of these links. Ideally, the thing they click on has the website stuff I told you about, which is proof of work. It's worse if it's just a Google Doc, and worse still if it's a Google Doc that doesn't have any legitimacy to it because the font is bad or something like that."
+  },
+  {
+   "start": 3010.3,
+   "speaker": "Austin Chen",
+   "text": "So you could iterate a bit on these things to make them good. Though almost obviously, the content of the Google Doc and the content of the message you send are going to be the most important thing."
+  },
+  {
+   "start": 3020.5,
+   "speaker": "Katja Grace",
+   "text": "Yeah. All right, thank you. Should we move to the last affordance then?"
+  },
+  {
+   "start": 3024.8,
+   "speaker": "Austin Chen",
+   "text": "Hiring people."
+  },
+  {
+   "start": 3026.9,
+   "speaker": "Katja Grace",
+   "text": "To be clear, I have done that some, but..."
+  },
+  {
+   "start": 3028.8,
+   "speaker": "Austin Chen",
+   "text": "How many people is AI Max now?"
+  },
+  {
+   "start": 3031.3,
+   "speaker": "Katja Grace",
+   "text": "It's currently basically 2 people plus some contractors. It used to be larger, but I don't have that much of an affordance for managing people, so."
+  },
+  {
+   "start": 3039,
+   "speaker": "Austin Chen",
+   "text": "That's a separate skill set, incidentally. I think I'm relatively better at hiring people than managing people, but there are ways you can go about that. So, for hiring people... maybe I'll use a somewhat expansive definition of hiring, because, for example, there's a very technical sense in which Akshay, running Frame Fellowship, is a legal employee of Manifund. That's how it's structured, that's how he's getting paid."
+  },
+  {
+   "start": 3056.4,
+   "speaker": "Katja Grace",
+   "text": "I was curious what you"
+  },
+  {
+   "start": 3058.4,
+   "speaker": "Austin Chen",
+   "text": "But it's not very much like a standard employment. I don't meet with him once a week or whatever. He just goes out and does things. And probably he will spin out Frame Fellowship; that was always part of the plan."
+  },
+  {
+   "start": 3083.4,
+   "speaker": "Austin Chen",
+   "text": "But we found him, and that's one kind of hiring. Or take Rachel Weinberg, my wife. I hired her to work with me on Manifund, when Scott Alexander pitched us on doing impact markets for the ACX Mini-Grants, way back in the day."
+  },
+  {
+   "start": 3103.9,
+   "speaker": "Austin Chen",
+   "text": "I pitched her on doing that thing together. At the time she was wanting to drop out of school, but wasn't sure what to do. I thought maybe she should code a bit, and she turned out to be an amazing coder. I didn't have time to run all the Manifunds, or to create Manifund. Manifund didn't even exist then, but maybe she could, and I could work with her a bit while I was also doing Manifold. That worked out amazing. And then, like I said, I probably more formally hired Saul to do Manifest together, things like that."
+  },
+  {
+   "start": 3134.5,
+   "speaker": "Austin Chen",
+   "text": "A bunch of people like that. I have a kind of radar: is this person pretty great, and do I maybe want to work with them in the future? Are they super confident, do they seem to have a lot of potential? And also, crucially, are they not already drowning in job offers? Maybe that's the flip side of it."
+  },
+  {
+   "start": 3158,
+   "speaker": "Austin Chen",
+   "text": "You kind of need to find the people before they're already scooped up by Anthropic."
+  },
+  {
+   "start": 3161.8,
+   "speaker": "Katja Grace",
+   "text": "Yeah. All right, so your process is that you're just going about your life, meeting a bunch of people and paying attention to whether they seem underused or great, and..."
+  },
+  {
+   "start": 3175.1,
+   "speaker": "Austin Chen",
+   "text": "Yeah, great, and happen to not be fully employed right now. A thing you could do is also try to poach people who are already employed someplace else but maybe unhappy. I'm less good at that; historically that's not been as much of what I do. The way I come into contact with many of these people is that I work in public a lot, and the things I do have a broad surface area,"
+  },
+  {
+   "start": 3197.3,
+   "speaker": "Austin Chen",
+   "text": "like Manifest, and even a very small recent example, launching JustWrite. I didn't really expect it to turn out this way, but a lot of people in the program are great. Some of them, I would love to hire. They're currently maybe a fellow in some program, so maybe I can hire them after things are over. So it's just: do stuff in the world and"
+  },
+  {
+   "start": 3218.9,
+   "speaker": "Austin Chen",
+   "text": "notice people. And it's good to write down names of people. I have many, many lists of names in my private Google Keep. One is for every year's Manifest, for example. As I go about my year, scrolling Twitter, whenever I read a particularly interesting link from a person who's not already in the broad rationalist canon, I put their name down in my Google Keep."
+  },
+  {
+   "start": 3243.2,
+   "speaker": "Austin Chen",
+   "text": "And then when it's time to invite the speakers, I have a year's worth of \"oh, these are interesting articles, I should invite some of these people,\" and about 30% of them come, and then it's..."
+  },
+  {
+   "start": 3254,
+   "speaker": "Katja Grace",
+   "text": "And then, having noticed that someone seems worth hiring, do you then think about what to do with them, or what"
+  },
+  {
+   "start": 3259.6,
+   "speaker": "Austin Chen",
+   "text": "Well,"
+  },
+  {
+   "start": 3259.9,
+   "speaker": "Katja Grace",
+   "text": "to hire them for?"
+  },
+  {
+   "start": 3261.2,
+   "speaker": "Austin Chen",
+   "text": "I think it's not really the case that people are generically great. Some people obviously are, but I feel really strongly that for people to succeed really well, there needs to be a strong fit between who they are as a person, what they want to do, and the shape of the project. So it's really a complex matching problem. You might have a bunch of ideas for things that you want to happen in the world."
+  },
+  {
+   "start": 3288.6,
+   "speaker": "Austin Chen",
+   "text": "And then also, not necessarily a bunch of people, but sometimes people you've met through various ways, and then sometimes it's, \"Oh yeah, that could be the match.\" I don't know."
+  },
+  {
+   "start": 3299.9,
+   "speaker": "Katja Grace",
+   "text": "Yeah, that makes sense. Thank you. Is there anything else we should talk about?"
+  },
+  {
+   "start": 3306.8,
+   "speaker": "Austin Chen",
+   "text": "Maybe we should go eat. I like eating. Thank you for sitting down and chatting. I am excited to see which of these affordances you try to work on. Actually, maybe I can ask you one question you can expand on. I would like to learn more about your affordances for writing essays, because I think you write very good essays."
+  },
+  {
+   "start": 3325.1,
+   "speaker": "Katja Grace",
+   "text": "Oh, thank you."
+  },
+  {
+   "start": 3326,
+   "speaker": "Austin Chen",
+   "text": "Or blog posts, if you want."
+  },
+  {
+   "start": 3328.4,
+   "speaker": "Katja Grace",
+   "text": "How do I go about that?"
+  },
+  {
+   "start": 3331.3,
+   "speaker": "Katja Grace",
+   "text": "I think there are a mixture of different processes. I've been blogging since 2007 or so, which was also about the start of my interacting with other people socially. I was a very shy high schooler, so in undergrad I decided to be gregarious, and also came across the internet and was immediately introduced to the blogosphere of that time, which included Overcoming Bias and Marginal Revolution, and other econ blogs. So I think I've for a long time had some sort of process going in my head where I'm looking out for things that are blogable."
+  },
+  {
+   "start": 3380.6,
+   "speaker": "Katja Grace",
+   "text": "Some sort of context, or something I have a taste for, is \"is that a point that you could blog?\""
+  },
+  {
+   "start": 3387.8,
+   "speaker": "Katja Grace",
+   "text": "Which I think is probably much narrower than what could actually be blogged. Early on I was very much \"all right, a blog post should be a new insight that you haven't heard anyone say before. It needs to be of ongoing value and interest.\" It would have been very hard for it to occur to me to write many of the blog posts people write about current events, unless it was making some broader point of timeless interest."
+  },
+  {
+   "start": 3421.6,
+   "speaker": "Austin Chen",
+   "text": "Yeah."
+  },
+  {
+   "start": 3422.5,
+   "speaker": "Katja Grace",
+   "text": "And I think I'm often noticing these things because I have some going model of what the canonical picture of the world is that people around me have, that I don't necessarily agree with, but I am modeling it. If I notice evidence that it is wrong, or something interesting that I think other people might listen to relative to that model of the world, then that's a way that something seems like a blog post."
+  },
+  {
+   "start": 3460,
+   "speaker": "Katja Grace",
+   "text": "For example, given the assumptions that people seemed to have at some point, I was sort of like, \"Wait, it's really weird that people aren't trying to slow down AI. Why do we never mention that?\" That's a way in which the evidence I'm seeing around me is not matching the canonical, abstract picture of people's beliefs."
+  },
+  {
+   "start": 3485.1,
+   "speaker": "Katja Grace",
+   "text": "And so I'm noticing that. I've advised people before, since I'm very enthusiastic about other people starting blogs, so I try to get them to start blogs a lot. One thing I've suggested people do is sit down and try to write a list of things that would make interesting blog posts, where they have any kind of take or point that they think other people don't normally think, that they could elaborate on. I find it much easier to do that than I would have expected. It's somehow not that hard to make a list of things."
+  },
+  {
+   "start": 3521.4,
+   "speaker": "Katja Grace",
+   "text": "So sometimes I do that, then I have some ideas, and I'm like, \"All right, time to write down that idea, I'm going to try and do it.\" And then very often I run into some sort of trouble in the middle of it, where it doesn't make sense as clearly as it did in my head, or there's some obvious problem with it and I can't find an answer to it, or I just get tired of writing the thing. I think last time I checked, I had 500 or so drafts."
+  },
+  {
+   "start": 3548.1,
+   "speaker": "Katja Grace",
+   "text": "Sitting around, where some of the drafts are just a single line with no further elaboration. So a lot of things don't make it to my blog, and that's one kind of process. A different kind of process is when sometimes I'm just like, \"Oh, this thing,\" and then I sit down and write it, and it takes 20 minutes, and I have a blog post, and it's good. I feel like those often work well. It's probably a way in which they're more alive, or something, than the ones I've really struggled at."
+  },
+  {
+   "start": 3580.3,
+   "speaker": "Austin Chen",
+   "text": "Yeah, that's interesting. You touched on one of the essays I very much remember you for: what if we just decided to try to stop? That wasn't the exact name. What was the exact name of that?"
+  },
+  {
+   "start": 3594.3,
+   "speaker": "Katja Grace",
+   "text": "Yeah, I just forget the exact name. Maybe we should think about slowing."
+  },
+  {
+   "start": 3597.3,
+   "speaker": "Austin Chen",
+   "text": "Yeah. To me, that was like a rock through the Overton window. I was like, oh, that is great, maybe we should think about that. You mentioned this is from the first process. Another essay that I really remember from you was \"We don't trade with ants.\" Do you remember which process that was?"
+  },
+  {
+   "start": 3614.5,
+   "speaker": "Katja Grace",
+   "text": "There are probably other processes doing that as well. Maybe the slowing down one wasn't exactly from that first process. It just kind of sounds somewhat like it. Another process that I guess this came from is that I'm often talking to people, and often they say things that I immediately think are wrong."
+  },
+  {
+   "start": 3642.7,
+   "speaker": "Austin Chen",
+   "text": "Okay. I thought it was just me, but."
+  },
+  {
+   "start": 3644.9,
+   "speaker": "Katja Grace",
+   "text": "Also, I'm not very conversationally assertive, so quite often I don't actually argue about it then and there, especially if it's a conversation with more than two people. Quite often I just try to remember the thing to write down later. This is one where people often say we don't trade with ants, and I'm often like, that's not great, right? So yeah, kind of disagreeableness."
+  },
+  {
+   "start": 3679.8,
+   "speaker": "Austin Chen",
+   "text": "Yeah, it's fun to think that a combination of disagreeableness and, in person, quietness, perhaps humility, leads to really great blog posts afterwards. I also vibe a bit with that, because with a lot of the projects that I do, there's some amount of expressing disagreement. Manifest, for example, tries to express a disagreement with how EAG is run. I really like the people who choose to go to an EAG, but I feel it's just not quite structured right. I was like, where's the joy? Where's the fun?"
+  },
+  {
+   "start": 3713.3,
+   "speaker": "Katja Grace",
+   "text": "I have described Manifest as being like that. It's sort of like EAG, but more joyful and positive, and I would say with a less professional vibe. I don't necessarily mean unprofessional in a bad way. The version of EA that I like being in most is not a professional thing. It's more like people are friends who care about similar things and are doing projects together. That's the bit that really matters to me, and I like that."
+  },
+  {
+   "start": 3751.8,
+   "speaker": "Austin Chen",
+   "text": "I really like that too, and that's why I was very excited about Firebell, your proposal for it."
+  },
+  {
+   "start": 3758.2,
+   "speaker": "Austin Chen",
+   "text": "I think you might have a vision of Firebell as being about trying to bring new people into AI safety, or helping them. But what I think is important and underprovided right now is just serving the existing people in AI safety and EA. I sometimes go around talking to them, and they're kind of doomy and kind of sad. Things are going really fast, and they don't know what to do. I'm a very optimistic person, so I don't feel those same things, but I'm sad that they're sad. These are my friends, and I want them to feel better."
+  },
+  {
+   "start": 3788.2,
+   "speaker": "Austin Chen",
+   "text": "I want to feed people's souls, I think. And I think Firebell has room to do that."
+  },
+  {
+   "start": 3799.2,
+   "speaker": "Katja Grace",
+   "text": "Yeah, interesting. Where it's more about building social community."
+  },
+  {
+   "start": 3804.8,
+   "speaker": "Austin Chen",
+   "text": "Yeah, even just among the people who have already agreed and dedicated their lives to working on AI safety things, I think that aspect of community is still not super well developed. There are piecemeal things. People throw house parties, there's Constellation, and there are other places where people can gather."
+  },
+  {
+   "start": 3828.4,
+   "speaker": "Austin Chen",
+   "text": "These are good, but I think it's really easy for people to drop off, and really easy to miss a lot. Anyway, I have many more questions I want to ask you about essay writing, but maybe we'll do that over lunch, and maybe the rest of the world will miss out."
+  },
+  {
+   "start": 3852.2,
+   "speaker": "Katja Grace",
+   "text": "Yes, too. You're welcome to continue a bit now if you like."
+  },
+  {
+   "start": 3856.4,
+   "speaker": "Austin Chen",
+   "text": "Well, let's stop now. I want to go eat. Maybe we'll just chat, and we'll figure out what to do on the podcast. Sorry. Thank you all for... I don't know how I did that."
+  }
+ ]
+}
