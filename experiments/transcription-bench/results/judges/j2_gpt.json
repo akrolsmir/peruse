@@ -1,0 +1,938 @@
+[
+ {
+  "window": 1,
+  "setup": "ds-fast",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Dropping Austin’s “Or even now” leaves David answering an unheard interjection and makes the opening exchange harder to follow."
+ },
+ {
+  "window": 1,
+  "setup": "opus55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "The edit preserves the exchange well but leaves avoidable stumbles such as “what matters a lot more is, oh, five people.”"
+ },
+ {
+  "window": 1,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 5,
+  "faithfulness": 7,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It gives Austin’s “I want to hear the bells” to David, misattributing the line that changes the subject."
+ },
+ {
+  "window": 1,
+  "setup": "ds-ctx-chunk",
+  "readability": 4,
+  "faithfulness": 7,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "It turns Austin’s “I want to hear the bells” into the fragment “the bells” and assigns it to Katja."
+ },
+ {
+  "window": 1,
+  "setup": "luna-fast",
+  "readability": 10,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "The clean edit occasionally makes speakers sound more certain, most clearly by dropping Katja’s “I think” about how many cities took part."
+ },
+ {
+  "window": 1,
+  "setup": "luna-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "The clearest uncorrected ASR artifact is “stay on people’s surfaces,” where the context suggests sofas or couches."
+ },
+ {
+  "window": 1,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 4,
+  "faithfulness": 8,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "It adds the unsupported surname “Krueger” to David’s speaker labels."
+ },
+ {
+  "window": 1,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "The public-ringing question ends on a bare “or” without punctuation to mark that Katja cuts in."
+ },
+ {
+  "window": 1,
+  "setup": "sonnet46-legacy",
+  "readability": 6,
+  "faithfulness": 6,
+  "accuracy": 7,
+  "overall": 6,
+  "note": "It cuts both Austin’s request to hear the bells and David’s reaction, so Katja starts comparing bells with no setup."
+ },
+ {
+  "window": 1,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 6,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "It changes Austin’s “I want to hear the bells” into “Want to hear these bells?”, turning his own request into an invitation to the others."
+ },
+ {
+  "window": 1,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "It makes Austin’s tentative question about daily public bell-ringing read like a statement."
+ },
+ {
+  "window": 1,
+  "setup": "prod",
+  "readability": 9,
+  "faithfulness": 4,
+  "accuracy": 3,
+  "overall": 4,
+  "note": "It gives Katja’s COVID analogy to Austin and removes their BLM misunderstanding and correction."
+ },
+ {
+  "window": 1,
+  "setup": "ds-ctx-chunk10",
+  "readability": 6,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "The edit leaves too much verbal clutter, notably David’s “So it felt—well, I mean,” before Austin cuts in."
+ },
+ {
+  "window": 4,
+  "setup": "ds-fast",
+  "readability": 4,
+  "faithfulness": 7,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "The camera aside is wrongly attributed to David, making him appear to thank himself."
+ },
+ {
+  "window": 4,
+  "setup": "prod",
+  "readability": 6,
+  "faithfulness": 5,
+  "accuracy": 2,
+  "overall": 4,
+  "note": "The speaker swaps give Katja both of David’s substantive contributions and give Austin Katja’s point about assigning scores."
+ },
+ {
+  "window": 4,
+  "setup": "sonnet46-legacy",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 4,
+  "overall": 6,
+  "note": "The polish masks unsupported identifications, most notably replacing the uncertain Scott surname with Aaronson and assigning Austin’s camera aside to a new speaker."
+ },
+ {
+  "window": 4,
+  "setup": "luna-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 4,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It reverses the funding mechanism by saying donations to Anthropic would be matched, when Anthropic’s money would follow other funders’ allocations."
+ },
+ {
+  "window": 4,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 5,
+  "faithfulness": 7,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "The seed-fund paragraph mangles Austin’s point that there might not be much time before the Anthropic funding wave."
+ },
+ {
+  "window": 4,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "It plausibly separates David’s sign-off from his funding pitch, but turns Austin’s clear warning that there may not be much time into the vague fragment “It might not be all that.”"
+ },
+ {
+  "window": 4,
+  "setup": "ds-ctx-chunk",
+  "readability": 3,
+  "faithfulness": 7,
+  "accuracy": 5,
+  "overall": 4,
+  "note": "It leaves major recognition errors and verbal clutter intact, including the opening claim that an index fund “is like a bias proportional” to market cap."
+ },
+ {
+  "window": 4,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 4,
+  "faithfulness": 3,
+  "accuracy": 3,
+  "overall": 3,
+  "note": "It replaces Austin’s estimate that the funding wave could hit in a month with an invented claim that Amodei and others might not know what to do."
+ },
+ {
+  "window": 4,
+  "setup": "ds-ctx-chunk10",
+  "readability": 4,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "The main turns are preserved, but conspicuous garbles such as “a bias proportional” and “I got to run a great conversation on” are left uncorrected."
+ },
+ {
+  "window": 4,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 3,
+  "faithfulness": 6,
+  "accuracy": 4,
+  "overall": 4,
+  "note": "It wrongly assigns Austin’s reservations about coalition-building to David, making David direct interested listeners to himself."
+ },
+ {
+  "window": 4,
+  "setup": "opus55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Its most conspicuous remaining garble is the transition into David’s data-center pitch, which still reads “I got to run. Great conversation on is.”"
+ },
+ {
+  "window": 4,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 7,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "It turns David’s apparent sign-off about needing to leave into a new claim that he has a funding idea to “run by people.”"
+ },
+ {
+  "window": 4,
+  "setup": "luna-fast",
+  "readability": 8,
+  "faithfulness": 5,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "It substitutes LTFF for CG and omits Anthropic’s billions from the explanation of who would supply the matching funds."
+ },
+ {
+  "window": 2,
+  "setup": "ds-fast",
+  "readability": 6,
+  "faithfulness": 9,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "The survey passage leaves likely ASR errors in place, notably “Case letter” and “backhander papers.”"
+ },
+ {
+  "window": 2,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "The survey explanation still reads like rough ASR, with garbled terms and unmarked cutoffs such as “because it's.”"
+ },
+ {
+  "window": 2,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "The edit folds David’s “if it happened” clarification into Austin’s answer, losing a small but meaningful exchange."
+ },
+ {
+  "window": 2,
+  "setup": "prod",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 4,
+  "overall": 6,
+  "note": "It wrongly gives David the million-point valuation and the 20% estimate, both of which Austin supplies."
+ },
+ {
+  "window": 2,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 5,
+  "faithfulness": 5,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "“And then we're still doomed, please” mangles David’s point that inadequate policy could leave them losing anyway."
+ },
+ {
+  "window": 2,
+  "setup": "ds-ctx-chunk",
+  "readability": 3,
+  "faithfulness": 10,
+  "accuracy": 6,
+  "overall": 5,
+  "note": "The near-verbatim edit leaves so many filler words, run-ons, and false starts that it still reads like a machine transcript."
+ },
+ {
+  "window": 2,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "It drops David’s explicit link between the proposed starting point and the creation of common knowledge."
+ },
+ {
+  "window": 2,
+  "setup": "opus55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 10,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "The main remaining problem is terminology: “case statement,” “backhander papers,” and “P risk” are left unresolved."
+ },
+ {
+  "window": 2,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "The dangling “As opposed to—” and the paragraph break after “all this energy,” make David’s argument harder to follow than it needs to be."
+ },
+ {
+  "window": 2,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "It retains the likely ASR error “backhander papers” in an otherwise well-cleaned survey passage."
+ },
+ {
+  "window": 2,
+  "setup": "ds-ctx-chunk10",
+  "readability": 4,
+  "faithfulness": 9,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "David’s main argument remains buried in a long, loosely punctuated paragraph that preserves too much spoken clutter."
+ },
+ {
+  "window": 2,
+  "setup": "sonnet46-legacy",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 5,
+  "overall": 7,
+  "note": "It leaves David and Austin identified only by machine speaker IDs even though the context supports naming them."
+ },
+ {
+  "window": 2,
+  "setup": "luna-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "It omits David’s recommendation to teach people that stopping development is achievable and direct their efforts toward it."
+ },
+ {
+  "window": 7,
+  "setup": "sonnet46-legacy",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "Dropping Austin’s “I thought it was just me” joke makes Katja’s account read more like a monologue than an exchange."
+ },
+ {
+  "window": 7,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 7,
+  "note": "The garbled “So that’s the reason we’re, kind of, disagreeableness” obscures the punch line of Katja’s explanation."
+ },
+ {
+  "window": 7,
+  "setup": "luna-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "Adding “So that’s where the disagreement comes from” makes Katja explain the point just before she lands it with “Disagreeableness.”"
+ },
+ {
+  "window": 7,
+  "setup": "ds-ctx-chunk",
+  "readability": 4,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 6,
+  "note": "Unrepaired false starts such as “I have some amount of it’s expressing disagreement” make Austin’s Manifest explanation hard to read."
+ },
+ {
+  "window": 7,
+  "setup": "prod",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Changing Austin’s “projects” to “products” misstates how he describes his work and fits poorly with Manifest as his example."
+ },
+ {
+  "window": 7,
+  "setup": "opus55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "The edit still leaves dangling fragments such as “I thought it was just me, but” and “Where’s the, you know?”"
+ },
+ {
+  "window": 7,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 3,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 5,
+  "note": "Broken syntax and abandoned starts are so frequent that readers repeatedly have to reconstruct the speakers’ sentences."
+ },
+ {
+  "window": 7,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 9,
+  "overall": 7,
+  "note": "Removing both of Austin’s substantive interjections flattens the exchange that leads into the observation about disagreeableness."
+ },
+ {
+  "window": 7,
+  "setup": "ds-fast",
+  "readability": 3,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 4,
+  "note": "Leaving “AICT” uncorrected obscures which community Austin thinks Firebell should serve."
+ },
+ {
+  "window": 7,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "Austin’s joke still ends in an abandoned “but,” an avoidable stumble in an otherwise smooth edit."
+ },
+ {
+  "window": 7,
+  "setup": "ds-ctx-chunk10",
+  "readability": 4,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 6,
+  "note": "Austin’s central observation still lacks a grammatical link between the combination of traits and the blog posts it produces."
+ },
+ {
+  "window": 7,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 2,
+  "faithfulness": 5,
+  "accuracy": 3,
+  "overall": 3,
+  "note": "It folds Austin’s “I thought it was just me” joke into Katja’s speech, turning a shared joke into a confusing self-reference."
+ },
+ {
+  "window": 7,
+  "setup": "luna-fast",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "It leaves Katja’s false start intact and prints her “disagreeableness” punch line twice, once on either side of Austin’s reaction."
+ },
+ {
+  "window": 3,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "The Frame Fellowship origin story still reads like an unedited false start, leaving the comparison to the CAIS letter hard to follow."
+ },
+ {
+  "window": 3,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 6,
+  "faithfulness": 4,
+  "accuracy": 1,
+  "overall": 3,
+  "note": "It reverses Austin and David throughout, assigning each speaker the other’s experiences and arguments."
+ },
+ {
+  "window": 3,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Changing the CAIS letter reference to “you instigated it” makes it sound as though David helped start the Frame Fellowship."
+ },
+ {
+  "window": 3,
+  "setup": "sonnet46-legacy",
+  "readability": 6,
+  "faithfulness": 7,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "It loses the CAIS letter comparison and leaves the reader with the muddled suggestion that either speaker might have started the Frame Fellowship."
+ },
+ {
+  "window": 3,
+  "setup": "ds-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "The edit turns “CAIS letter” into “case statement,” obscuring the specific initiative Austin is comparing with the Frame Fellowship."
+ },
+ {
+  "window": 3,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "The rewrite tangles the two origin stories, making it sound as though the CAIS statement might have been the idea that started in Austin’s head."
+ },
+ {
+  "window": 3,
+  "setup": "ds-fast",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "It leaves too many repetitions and broken constructions intact, including “I think we’ll, I think we’ll be there” and the garbled handoff into the academic analogy."
+ },
+ {
+  "window": 3,
+  "setup": "luna-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 6,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "It inserts an unsupported direct address to Katja where Austin was drawing a comparison to the CAIS letter."
+ },
+ {
+  "window": 3,
+  "setup": "prod",
+  "readability": 7,
+  "faithfulness": 5,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It cuts David’s reaction to the fellowship and his reply about attending, leaving Austin’s “Thank you” without a cue and flattening the exchange."
+ },
+ {
+  "window": 3,
+  "setup": "ds-ctx-chunk10",
+  "readability": 3,
+  "faithfulness": 9,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It barely edits the spoken clutter, retaining repeated filler and raw stumbles such as “like no- like knowledgeable.”"
+ },
+ {
+  "window": 3,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "It leaves the recognizable CAIS reference as “case letter,” so a key comparison reads like an unexplained phrase."
+ },
+ {
+  "window": 3,
+  "setup": "opus55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Replacing the CAIS letter with the vague “instigated things” removes the specific precedent Austin was invoking."
+ },
+ {
+  "window": 3,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "Its clearest factual slip is changing the event venue from Lighthaven to Lightcone."
+ },
+ {
+  "window": 0,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "Several sentences still read like raw speech, especially Austin’s tangled comparison about how much rationalists value aesthetics."
+ },
+ {
+  "window": 0,
+  "setup": "prod",
+  "readability": 8,
+  "faithfulness": 5,
+  "accuracy": 4,
+  "overall": 5,
+  "note": "It rewrites the handoff to David by dropping his question about whether he should be there, inventing a follow-up for Katja, and giving her Austin’s movement-building line."
+ },
+ {
+  "window": 0,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "The website name is rendered inconsistently as “Jesper” and “Just Right,” leaving a likely ASR error unresolved."
+ },
+ {
+  "window": 0,
+  "setup": "opus55-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 10,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "The remaining rough spot is David’s “last-minute introduction,” which is awkward when he’s describing himself as a last-minute addition to the conversation."
+ },
+ {
+  "window": 0,
+  "setup": "sonnet46-legacy",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "It leaves the machine speaker labels in place even though the speakers are identifiable, making the handoff to David harder to follow."
+ },
+ {
+  "window": 0,
+  "setup": "luna-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 9,
+  "note": "It turns the generic-sounding “pause and stop stuff” into explicit references to PauseAI and StopAI without enough evidence that Austin meant both organizations."
+ },
+ {
+  "window": 0,
+  "setup": "ds-ctx-chunk",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 7,
+  "overall": 6,
+  "note": "The website advice retains a chain of false starts, including “how do you make a—you can make a pretty good website, again, just by—sorry,” that needs another editing pass."
+ },
+ {
+  "window": 0,
+  "setup": "ds-fast",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "It renders what appears to be the same website as both “Jasper” and “Just Right” without resolving the discrepancy."
+ },
+ {
+  "window": 0,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "David’s “I’m here as a last introduction” remains an obvious transcription snag in an otherwise smooth edit."
+ },
+ {
+  "window": 0,
+  "setup": "ds-ctx-chunk10",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "It presents PauseAI and StopAI as definite organization names where the supplied transcript supports only the more general “pause and stop stuff.”"
+ },
+ {
+  "window": 0,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "The polished prose still leaves a likely naming error unresolved by calling the website “Jesper” in Austin’s turn and “Just Right” in Katja’s."
+ },
+ {
+  "window": 0,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "The opening comparison about rationalists’ default views on aesthetics is still syntactically tangled rather than edited into a clear sentence."
+ },
+ {
+  "window": 0,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 4,
+  "faithfulness": 3,
+  "accuracy": 3,
+  "overall": 3,
+  "note": "It repeatedly replaces dialogue with unsupported new lines, most clearly turning David’s chance hallway encounter into a claim that he dragged the others into the hall."
+ },
+ {
+  "window": 5,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "The main remaining rough spot is Katja’s interruption, which still reads like an unfinished false start."
+ },
+ {
+  "window": 5,
+  "setup": "sonnet46-legacy",
+  "readability": 7,
+  "faithfulness": 9,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "An unnecessary speaker break splits “kidney donation” in two, interrupting an otherwise clean edit."
+ },
+ {
+  "window": 5,
+  "setup": "luna-fast",
+  "readability": 10,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "The edit silently substitutes the standard expansion “customer relationship management” for Austin’s own informal explanation of CRM."
+ },
+ {
+  "window": 5,
+  "setup": "prod",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "The edit trims the sponsor distinction down to a bare assertion, losing Austin’s explanation that sponsors pay to associate their brand with the conference."
+ },
+ {
+  "window": 5,
+  "setup": "ds-ctx-chunk10",
+  "readability": 5,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 6,
+  "note": "The edit leaves a conspicuous break between “organ” and “donation,” along with enough verbal clutter to make the passage feel only partly edited."
+ },
+ {
+  "window": 5,
+  "setup": "ds-ctx-chunk",
+  "readability": 4,
+  "faithfulness": 8,
+  "accuracy": 7,
+  "overall": 5,
+  "note": "False starts and broken constructions remain throughout, most noticeably in “talk about prediction” and the split before “kidney donation.”"
+ },
+ {
+  "window": 5,
+  "setup": "luna-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "It turns the garbled phrase after “wanted to see him talk” into a definite claim that the team wanted to hear Scott speak about prediction markets."
+ },
+ {
+  "window": 5,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 6,
+  "accuracy": 5,
+  "overall": 5,
+  "note": "It reverses Austin’s explicit “downward incentive gradient” to “upward,” even though the explanation that follows is unchanged."
+ },
+ {
+  "window": 5,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "The edit retains false starts that should have been cleaned up, especially the paragraph break in the middle of the correction to “kidney donation.”"
+ },
+ {
+  "window": 5,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 7,
+  "faithfulness": 6,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "It gives Katja an unsupported “Salesforce?” interjection where the source has her ask what CRM stands for."
+ },
+ {
+  "window": 5,
+  "setup": "opus55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 10,
+  "accuracy": 9,
+  "overall": 8,
+  "note": "It preserves Austin’s meaning closely but leaves avoidable disfluencies such as “organ, uh, kidney donation” and the unfinished “oh, can you.”"
+ },
+ {
+  "window": 5,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "It supplies “prediction markets” as the topic the team wanted to hear Scott discuss, even though the source is unclear at that point."
+ },
+ {
+  "window": 5,
+  "setup": "ds-fast",
+  "readability": 4,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 5,
+  "note": "It misnames one of the three central invitees as “Zvi Moshkowitz” rather than Zvi Mowshowitz."
+ },
+ {
+  "window": 6,
+  "setup": "prod",
+  "readability": 8,
+  "faithfulness": 5,
+  "accuracy": 5,
+  "overall": 6,
+  "note": "The edit drops the more formal hire for Manifest, losing the example that contrasts with Austin’s looser hiring arrangements."
+ },
+ {
+  "window": 6,
+  "setup": "audio-google/gemini-3.8-flash",
+  "readability": 6,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "The line “Some of them are like, ‘Yeah, I would love to hire them’” makes it sound as though the fellows, rather than Austin, are doing the hiring."
+ },
+ {
+  "window": 6,
+  "setup": "sonnetctx-ds-chunk",
+  "readability": 5,
+  "faithfulness": 9,
+  "accuracy": 7,
+  "overall": 7,
+  "note": "Long, lightly edited paragraphs preserve the substance but leave distracting false starts such as “A bunch of people who have...”"
+ },
+ {
+  "window": 6,
+  "setup": "luna-ctx-chunk",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 7,
+  "overall": 8,
+  "note": "It leaves the machine transcript’s “ASX mini-grants” uncorrected, obscuring the reference to Scott Alexander’s ACX mini-grants."
+ },
+ {
+  "window": 6,
+  "setup": "ds-fast",
+  "readability": 4,
+  "faithfulness": 9,
+  "accuracy": 6,
+  "overall": 6,
+  "note": "Several paragraph breaks cut Austin off mid-sentence and restart under his name, most awkwardly between “and” and “notice people.”"
+ },
+ {
+  "window": 6,
+  "setup": "ds-ctx-chunk10",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "It replaces the specific ACX mini-grants reference with the generic and potentially misleading “AI safety mini-grants.”"
+ },
+ {
+  "window": 6,
+  "setup": "ds-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 6,
+  "overall": 7,
+  "note": "Calling Scott Alexander’s ACX mini-grants “AI safety mini grants” loses the specific program Austin is referring to."
+ },
+ {
+  "window": 6,
+  "setup": "sonnet55-ctx-chunk",
+  "readability": 7,
+  "faithfulness": 7,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "It jumps from Katja’s opening fragment to “But it’s not very much like a standard employment,” omitting who Akshay is and the Manifund arrangement that makes the contrast intelligible."
+ },
+ {
+  "window": 6,
+  "setup": "haiku55-ctx-chunk",
+  "readability": 6,
+  "faithfulness": 8,
+  "accuracy": 8,
+  "overall": 7,
+  "note": "The JustWrite passage makes fellowship status sound like a condition for wanting to hire someone, when Austin raised it as a possible reason to wait."
+ },
+ {
+  "window": 6,
+  "setup": "ds-think-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 7,
+  "accuracy": 4,
+  "overall": 6,
+  "note": "Leaving “spin out Frame Fellowship to be 1, 2, 3” in place makes the planned spinout unintelligible."
+ },
+ {
+  "window": 6,
+  "setup": "opus55-ctx-chunk",
+  "readability": 8,
+  "faithfulness": 9,
+  "accuracy": 9,
+  "overall": 9,
+  "note": "The main remaining rough spot is the abandoned “A bunch of people who have...” immediately before the hiring-radar explanation."
+ },
+ {
+  "window": 6,
+  "setup": "sonnet46-legacy",
+  "readability": 8,
+  "faithfulness": 8,
+  "accuracy": 5,
+  "overall": 7,
+  "note": "It renders Frame Fellowship as “FLAME Fellowship,” turning an ASR confusion into a confident proper-name error."
+ },
+ {
+  "window": 6,
+  "setup": "luna-fast",
+  "readability": 9,
+  "faithfulness": 7,
+  "accuracy": 8,
+  "overall": 8,
+  "note": "The polish strips out meaningful hedges, most clearly when Austin’s tentative “probably did more formally hire” becomes the definite “I formally hired Saul.”"
+ }
+]
